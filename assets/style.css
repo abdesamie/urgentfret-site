@@ -17,7 +17,7 @@ a { color: var(--primary); }
 
 header { background: var(--dark); color: #fff; position: sticky; top: 0; z-index: 10; }
 .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 16px; flex-wrap: wrap; }
-.logo img { display: block; }
+.logo img { display: block; height: 34px; width: auto; }
 .logo { color: #fff; font-weight: 800; text-decoration: none; font-size: 1.3rem; }
 .logo span { color: var(--accent); }
 .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
@@ -91,6 +91,7 @@ footer a { color: #fff; }
 }
 
 @media (max-width: 640px) {
+  .logo img { height: 28px; }
   .menu-toggle { display: inline-block; }
   .nav-links { display: none; width: 100%; flex-direction: column; align-items: flex-start; gap: 10px; padding-bottom: 8px; }
   .nav-links.open { display: flex; }

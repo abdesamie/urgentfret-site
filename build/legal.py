@@ -11,7 +11,7 @@ LEGAL = {
             "title": "Mentions légales",
             "sections": [
                 ("Éditeur du site", [
-                    "Logipont, [forme juridique à compléter], au capital de [montant], siège social : [adresse complète], Tanger, Maroc.",
+                    "Logiterranea, [forme juridique à compléter], au capital de [montant], siège social : [adresse complète], Tanger, Maroc.",
                     "Registre de commerce : [numéro] · ICE : [numéro] · Identifiant fiscal : [numéro].",
                     "Téléphone : +33 751288677 · E-mail : harish.abhijeet@gmail.com.",
                     "Directeur de la publication : [nom du gérant].",
@@ -20,7 +20,7 @@ LEGAL = {
                     "Le site est hébergé par GitHub, Inc., San Francisco (États-Unis).",
                 ]),
                 ("Rôle de la société", [
-                    "Logipont identifie un transporteur disponible à partir de votre demande et vous met en relation avec lui. Le transporteur gère l'exécution de l'expédition. Les délais et les prix indiqués sur le site sont indicatifs et confirmés avant toute prise en charge.",
+                    "Logiterranea identifie un transporteur disponible à partir de votre demande et vous met en relation avec lui. Le transporteur gère l'exécution de l'expédition. Les délais et les prix indiqués sur le site sont indicatifs et confirmés avant toute prise en charge.",
                 ]),
                 ("Propriété intellectuelle", [
                     "Les textes, images et éléments graphiques du site sont protégés. Toute reproduction sans autorisation écrite est interdite.",
@@ -64,7 +64,7 @@ LEGAL = {
             "title": "Legal notice",
             "sections": [
                 ("Publisher", [
-                    "Logipont, [legal form to complete], share capital [amount], registered office: [full address], Tangier, Morocco.",
+                    "Logiterranea, [legal form to complete], share capital [amount], registered office: [full address], Tangier, Morocco.",
                     "Trade register: [number] · ICE: [number] · Tax ID: [number].",
                     "Phone: +33 751288677 · Email: harish.abhijeet@gmail.com.",
                     "Publication director: [manager's name].",
@@ -73,7 +73,7 @@ LEGAL = {
                     "This website is hosted by GitHub, Inc., San Francisco (United States).",
                 ]),
                 ("Role of the company", [
-                    "Logipont identifies an available carrier from your request and connects you with them. The carrier carries out the shipment. Lead times and prices shown on this website are indicative and confirmed before any pickup.",
+                    "Logiterranea identifies an available carrier from your request and connects you with them. The carrier carries out the shipment. Lead times and prices shown on this website are indicative and confirmed before any pickup.",
                 ]),
                 ("Intellectual property", [
                     "The texts, images and graphic elements of this website are protected. Any reproduction without written permission is prohibited.",
@@ -117,7 +117,7 @@ LEGAL = {
             "title": "Aviso legal",
             "sections": [
                 ("Editor del sitio", [
-                    "Logipont, [forma jurídica por completar], capital social [importe], domicilio social: [dirección completa], Tánger, Marruecos.",
+                    "Logiterranea, [forma jurídica por completar], capital social [importe], domicilio social: [dirección completa], Tánger, Marruecos.",
                     "Registro mercantil: [número] · ICE: [número] · Identificación fiscal: [número].",
                     "Teléfono: +33 751288677 · Correo electrónico: harish.abhijeet@gmail.com.",
                     "Director de la publicación: [nombre del gerente].",
@@ -126,7 +126,7 @@ LEGAL = {
                     "El sitio está alojado por GitHub, Inc., San Francisco (Estados Unidos).",
                 ]),
                 ("Función de la empresa", [
-                    "Logipont identifica un transportista disponible a partir de su solicitud y le pone en contacto con él. El transportista realiza el envío. Los plazos y precios indicados en el sitio son orientativos y se confirman antes de cualquier recogida.",
+                    "Logiterranea identifica un transportista disponible a partir de su solicitud y le pone en contacto con él. El transportista realiza el envío. Los plazos y precios indicados en el sitio son orientativos y se confirman antes de cualquier recogida.",
                 ]),
                 ("Propiedad intelectual", [
                     "Los textos, imágenes y elementos gráficos del sitio están protegidos. Queda prohibida cualquier reproducción sin autorización escrita.",

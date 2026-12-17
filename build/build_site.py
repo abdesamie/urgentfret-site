@@ -22,9 +22,9 @@ UPDATED = "2026-12-17"
 NOINDEX = True
 REVIEWED = False
 BYLINE = {
-    "fr": ("Équipe Logipont, Tanger", "Mis à jour le 17 décembre 2026"),
-    "en": ("Logipont team, Tangier", "Updated December 17, 2026"),
-    "es": ("Equipo Logipont, Tánger", "Actualizado el 17 de diciembre de 2026"),
+    "fr": ("Équipe Logiterranea, Tanger", "Mis à jour le 17 décembre 2026"),
+    "en": ("Logiterranea team, Tangier", "Updated December 17, 2026"),
+    "es": ("Equipo Logiterranea, Tánger", "Actualizado el 17 de diciembre de 2026"),
 }
 
 ROUTES = [
@@ -39,7 +39,7 @@ T = {
     "fr": {
         "anchor": "#devis",
         "prefix": "Maroc → ",
-        "title": "Transport urgent du Maroc vers {to} | Transporteur disponible | Logipont",
+        "title": "Transport urgent du Maroc vers {to} | Transporteur disponible | Logiterranea",
         "desc": "Transport urgent du Maroc vers {to} : chargement à Casablanca, Agadir, Marrakech, Fès, Tanger et ailleurs, sortie principale Tanger Med. Décrivez votre besoin, nous vous mettons en relation avec un transporteur disponible.",
         "h1": "Transport urgent du Maroc vers {to}",
         "lead": "Vous devez expédier rapidement du Maroc vers {to} ? Décrivez votre besoin : nous identifions un transporteur disponible sur ce trajet, qui vous contacte et prend en charge l'opération.",
@@ -56,7 +56,7 @@ T = {
     "en": {
         "anchor": "#request",
         "prefix": "Morocco → ",
-        "title": "Urgent transport from Morocco to {to} | Available carrier | Logipont",
+        "title": "Urgent transport from Morocco to {to} | Available carrier | Logiterranea",
         "desc": "Urgent transport from Morocco to {to}: loading in Casablanca, Agadir, Marrakech, Fez, Tangier and elsewhere, main exit Tangier Med. Describe your need and we match you with an available carrier.",
         "h1": "Urgent transport from Morocco to {to}",
         "lead": "Need to ship quickly from Morocco to {to}? Describe your need: we identify a carrier available on this route, who contacts you and handles the operation.",
@@ -73,7 +73,7 @@ T = {
     "es": {
         "anchor": "#solicitud",
         "prefix": "Marruecos → ",
-        "title": "Transporte urgente de Marruecos a {to} | Transportista disponible | Logipont",
+        "title": "Transporte urgente de Marruecos a {to} | Transportista disponible | Logiterranea",
         "desc": "Transporte urgente de Marruecos a {to}: carga en Casablanca, Agadir, Marrakech, Fez, Tánger y otras ciudades, salida principal Tanger Med. Describa su necesidad y le asignamos un transportista disponible.",
         "h1": "Transporte urgente de Marruecos a {to}",
         "lead": "¿Necesita enviar rápidamente desde Marruecos a {to}? Describa su necesidad: identificamos un transportista disponible en esta ruta, que le contacta y gestiona la operación.",
@@ -109,8 +109,8 @@ def head(lang, title, desc, path, extra_ld="", og_type="website"):
   <meta property="og:type" content="{og_type}">
   <meta property="og:url" content="{DOMAIN}/{lang}/{path}">
   <meta name="robots" content="{'noindex, nofollow' if NOINDEX else 'index, follow'}">
-  <link rel="icon" type="image/svg+xml" href="{'../' * (path.count('/') + 1)}assets/icon.svg?v=3">
-  <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css?v=2">{extra_ld}
+  <link rel="icon" type="image/svg+xml" href="{'../' * (path.count('/') + 1)}assets/icon.svg?v=4">
+  <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css?v=3">{extra_ld}
 </head>
 <body>
 """
@@ -121,7 +121,7 @@ def header(lang, root, home, guides_link, path, alt_paths=None):
     alt = alt_paths or {l: path for l in LANGS}
     return f"""<header>
   <div class="container nav">
-    <a class="logo" href="{home}"><img src="{root}assets/logo.svg?v=3" alt="Logipont" height="34"></a>
+    <a class="logo" href="{home}"><img src="{root}assets/logo.svg?v=4" alt="Logiterranea" height="34"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
     <nav class="nav-links">
       <a href="{home}">{t["labels"]["back"]}</a>
@@ -143,7 +143,7 @@ def footer(lang, root="../../"):
     return f"""<footer>
   <div class="container foot">
     <div>
-      <strong>Logipont</strong><br>
+      <strong>Logiterranea</strong><br>
       {t["footer"]}<br>
       <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:harish.abhijeet@gmail.com">harish.abhijeet@gmail.com</a>
     </div>
@@ -172,7 +172,7 @@ def route_page(lang, route):
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "{html.escape(t["h1"].format(to=to))}",
-    "provider": {{ "@type": "Organization", "name": "Logipont" }},
+    "provider": {{ "@type": "Organization", "name": "Logiterranea" }},
     "areaServed": "{html.escape(to)}",
     "url": "{DOMAIN}/{lang}/{path}"
   }}
@@ -289,7 +289,7 @@ def guides_index(lang):
     t = T[lang]
     L = t["labels"]
     path = "guides/"
-    title = f"{L['guides']} | Logipont"
+    title = f"{L['guides']} | Logiterranea"
     desc = {
         "fr": "Guides pratiques pour les transports routiers entre le Maroc et l'Europe : documents, préparation d'une demande urgente, groupage, frontière et température dirigée.",
         "en": "Practical guides for road transport between Morocco and Europe: documents, urgent requests, groupage, border crossing and temperature-controlled transport.",
@@ -327,7 +327,7 @@ def article_page(lang, article):
     t = T[lang]
     L = t["labels"]
     path = f"guides/{article['slug']}/"
-    title = f"{article['title']} | Logipont"
+    title = f"{article['title']} | Logiterranea"
     desc = article["description"]
     body = []
     in_list = False
@@ -346,7 +346,7 @@ def article_page(lang, article):
     "headline": "{html.escape(article["title"])}",
     "description": "{html.escape(desc)}",
     "inLanguage": "{lang}",
-    "author": {{ "@type": "Organization", "name": "Logipont" }},
+    "author": {{ "@type": "Organization", "name": "Logiterranea" }},
     "dateModified": "{UPDATED}",
     "url": "{DOMAIN}/{lang}/{path}"
   }}
@@ -382,7 +382,7 @@ def legal_page(lang, kind):
     data = L[kind]
     slug = L["slug_legal"] if kind == "legal" else L["slug_privacy"]
     path = f"{slug}/"
-    title = f"{data['title']} | Logipont"
+    title = f"{data['title']} | Logiterranea"
     desc = data["sections"][0][1][0]
     body = []
     for heading, paras in data["sections"]:
