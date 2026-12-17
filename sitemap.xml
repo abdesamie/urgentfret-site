@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://example.com/fr/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/"/>
@@ -8,16 +7,10 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
   </url>
   <url>
-    <loc>https://example.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
-  </url>
-  <url>
-    <loc>https://example.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
+    <loc>https://example.com/fr/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/"/>
   </url>
   <url>
     <loc>https://example.com/fr/tanger-algesiras/</loc>
@@ -50,6 +43,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/tanger-allemagne/"/>
   </url>
   <url>
+    <loc>https://example.com/fr/guides/documents-transport-maroc-espagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/documents-transport-maroc-espagne/"/>
+  </url>
+  <url>
+    <loc>https://example.com/fr/guides/preparer-transport-urgent/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/preparer-transport-urgent/"/>
+  </url>
+  <url>
+    <loc>https://example.com/fr/guides/groupage-ou-camion-complet/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/groupage-ou-camion-complet/"/>
+  </url>
+  <url>
+    <loc>https://example.com/fr/guides/frontiere-et-delais-tanger-med/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/frontiere-et-delais-tanger-med/"/>
+  </url>
+  <url>
+    <loc>https://example.com/fr/guides/transport-temperature-dirigee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/transport-temperature-dirigee/"/>
+  </url>
+  <url>
+    <loc>https://example.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
+  </url>
+  <url>
+    <loc>https://example.com/en/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/"/>
+  </url>
+  <url>
     <loc>https://example.com/en/tanger-algesiras/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/tanger-algesiras/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/tanger-algesiras/"/>
@@ -80,6 +115,48 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/tanger-allemagne/"/>
   </url>
   <url>
+    <loc>https://example.com/en/guides/documents-transport-maroc-espagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/documents-transport-maroc-espagne/"/>
+  </url>
+  <url>
+    <loc>https://example.com/en/guides/preparer-transport-urgent/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/preparer-transport-urgent/"/>
+  </url>
+  <url>
+    <loc>https://example.com/en/guides/groupage-ou-camion-complet/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/groupage-ou-camion-complet/"/>
+  </url>
+  <url>
+    <loc>https://example.com/en/guides/frontiere-et-delais-tanger-med/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/frontiere-et-delais-tanger-med/"/>
+  </url>
+  <url>
+    <loc>https://example.com/en/guides/transport-temperature-dirigee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/transport-temperature-dirigee/"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/"/>
+  </url>
+  <url>
     <loc>https://example.com/es/tanger-algesiras/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/tanger-algesiras/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/tanger-algesiras/"/>
@@ -108,5 +185,35 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/tanger-allemagne/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/tanger-allemagne/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/tanger-allemagne/"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/guides/documents-transport-maroc-espagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/documents-transport-maroc-espagne/"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/guides/preparer-transport-urgent/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/preparer-transport-urgent/"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/guides/groupage-ou-camion-complet/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/groupage-ou-camion-complet/"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/guides/frontiere-et-delais-tanger-med/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/frontiere-et-delais-tanger-med/"/>
+  </url>
+  <url>
+    <loc>https://example.com/es/guides/transport-temperature-dirigee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/transport-temperature-dirigee/"/>
   </url>
 </urlset>
