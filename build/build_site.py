@@ -5,6 +5,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content_fr, content_en, content_es
+from legal import LEGAL, DATE as LEGAL_DATE
 
 SITE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DOMAIN = "https://example.com"
@@ -13,6 +14,7 @@ LANGS = ["fr", "en", "es"]
 CONTENT = {"fr": content_fr, "en": content_en, "es": content_es}
 
 UPDATED = "2026-12-17"
+NOINDEX = True
 REVIEWED = False
 BYLINE = {
     "fr": ("Équipe UrgentFret, Tanger", "Mis à jour le 17 décembre 2026"),
@@ -98,15 +100,16 @@ def head(lang, title, desc, path, extra_ld="", og_type="website"):
   <meta property="og:description" content="{html.escape(desc)}">
   <meta property="og:type" content="{og_type}">
   <meta property="og:url" content="{DOMAIN}/{lang}/{path}">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="{'noindex, nofollow' if NOINDEX else 'index, follow'}">
   <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css">{extra_ld}
 </head>
 <body>
 """
 
 
-def header(lang, root, home, guides_link, path):
+def header(lang, root, home, guides_link, path, alt_paths=None):
     t = T[lang]
+    alt = alt_paths or {l: path for l in LANGS}
     return f"""<header>
   <div class="container nav">
     <a class="logo" href="{home}">Urgent<span>Fret</span></a>
@@ -116,23 +119,27 @@ def header(lang, root, home, guides_link, path):
       <a href="{guides_link}">{t["labels"]["guides"]}</a>
     </nav>
     <div class="lang">
-      <a href="{root}fr/{path}" lang="fr">FR</a>
-      <a href="{root}en/{path}" lang="en">EN</a>
-      <a href="{root}es/{path}" lang="es">ES</a>
+      <a href="{root}fr/{alt["fr"]}" lang="fr">FR</a>
+      <a href="{root}en/{alt["en"]}" lang="en">EN</a>
+      <a href="{root}es/{alt["es"]}" lang="es">ES</a>
     </div>
   </div>
 </header>
 """
 
 
-def footer(lang):
+def footer(lang, root="../../"):
     t = T[lang]
+    L = LEGAL[lang]
     return f"""<footer>
   <div class="container foot">
     <div>
       <strong>UrgentFret</strong><br>
       {t["footer"]}<br>
       <a href="tel:+212600000000">+212 6 00 00 00 00</a> · <a href="mailto:contact@example.com">contact@example.com</a>
+    </div>
+    <div>
+      <a href="{root}{lang}/{L["slug_legal"]}/">{L["label_legal"]}</a> · <a href="{root}{lang}/{L["slug_privacy"]}/">{L["label_privacy"]}</a>
     </div>
   </div>
 </footer>
@@ -258,7 +265,7 @@ def route_page(lang, route):
 
 </main>
 
-{footer(lang)}
+{footer(lang, depth)}
 <script src="{depth}assets/main.js"></script>
 </body>
 </html>
@@ -296,7 +303,7 @@ def guides_index(lang):
 </section>
 </main>
 
-{footer(lang)}
+{footer(lang, "../../")}
 <script src="../../assets/main.js"></script>
 </body>
 </html>
@@ -350,8 +357,44 @@ def article_page(lang, article):
 </section>
 </main>
 
-{footer(lang)}
+{footer(lang, "../../../")}
 <script src="../../../assets/main.js"></script>
+</body>
+</html>
+"""
+
+
+def legal_page(lang, kind):
+    L = LEGAL[lang]
+    data = L[kind]
+    slug = L["slug_legal"] if kind == "legal" else L["slug_privacy"]
+    path = f"{slug}/"
+    title = f"{data['title']} | UrgentFret"
+    desc = data["sections"][0][1][0]
+    body = []
+    for heading, paras in data["sections"]:
+        body.append(f"    <h2>{html.escape(heading)}</h2>")
+        for para in paras:
+            body.append(f"    <p>{html.escape(para)}</p>")
+    alt = {l: f"{LEGAL[l]['slug_legal' if kind == 'legal' else 'slug_privacy']}/" for l in LANGS}
+    return head(lang, title, desc[:155], path) + header(lang, "../../", "../", "../", path, alt) + f"""
+<main>
+<section class="hero">
+  <div class="container">
+    <h1>{html.escape(data['title'])}</h1>
+    <p class="lead">{html.escape(L['draft'])}</p>
+  </div>
+</section>
+<section>
+  <div class="container" style="max-width:780px">
+{chr(10).join(body)}
+    <p class="form-note">{LEGAL_DATE}</p>
+  </div>
+</section>
+</main>
+
+{footer(lang, "../../")}
+<script src="../../assets/main.js"></script>
 </body>
 </html>
 """
@@ -370,6 +413,8 @@ def build():
             write(os.path.join(SITE, lang, route["slug"], "index.html"), route_page(lang, route))
             count += 1
         write(os.path.join(SITE, lang, "guides", "index.html"), guides_index(lang))
+        write(os.path.join(SITE, lang, LEGAL[lang]["slug_legal"], "index.html"), legal_page(lang, "legal"))
+        write(os.path.join(SITE, lang, LEGAL[lang]["slug_privacy"], "index.html"), legal_page(lang, "privacy"))
         count += 1
         for article in CONTENT[lang].ARTICLES:
             write(os.path.join(SITE, lang, "guides", article["slug"], "index.html"), article_page(lang, article))

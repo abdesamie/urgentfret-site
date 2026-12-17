@@ -48,3 +48,11 @@ Vérifiez à chaque fois que le lien est en `dofollow` si possible, et que l'ann
 - Ajoutez le site à Google Search Console, puis soumettez `sitemap.xml`.
 - Vérifiez que les pages s'indexent (commande `site:votredomaine.com` dans Google).
 - Mesurez chaque mois : impressions, clics, demandes reçues via le formulaire et les pages les plus consultées.
+
+## 7. Google Search Console (après passage au domaine réel)
+
+1. Ouvrez https://search.google.com/search-console et ajoutez votre domaine (propriété « Domaine », validée par DNS).
+2. Dans le menu « Sitemaps », soumettez `https://votredomaine/sitemap.xml`.
+3. Retirez le `noindex` des pages (fr, en, es, index, trajets, guides) et des pages légales, puis relancez `python3 build/build_site.py` après avoir modifié `NOINDEX = False` dans `build/build_site.py`.
+4. Utilisez « Inspection d'URL » sur l'accueil pour demander une indexation.
+5. Vérifiez la couverture après 2 à 4 semaines : erreurs, pages exclues, pages indexées.
