@@ -137,7 +137,7 @@ def footer(lang, root="../../"):
     <div>
       <strong>Logipont</strong><br>
       {t["footer"]}<br>
-      <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:contact@example.com">contact@example.com</a>
+      <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:harish.abhijeet@gmail.com">harish.abhijeet@gmail.com</a>
     </div>
     <div>
       <a href="{root}{lang}/{L["slug_legal"]}/">{L["label_legal"]}</a> · <a href="{root}{lang}/{L["slug_privacy"]}/">{L["label_privacy"]}</a>
