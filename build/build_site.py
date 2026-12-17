@@ -101,7 +101,7 @@ def head(lang, title, desc, path, extra_ld="", og_type="website"):
   <meta property="og:type" content="{og_type}">
   <meta property="og:url" content="{DOMAIN}/{lang}/{path}">
   <meta name="robots" content="{'noindex, nofollow' if NOINDEX else 'index, follow'}">
-  <link rel="icon" type="image/svg+xml" href="{'../' * (path.count('/') + 1)}assets/logo.svg?v=2">
+  <link rel="icon" type="image/svg+xml" href="{'../' * (path.count('/') + 1)}assets/icon.svg?v=3">
   <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css">{extra_ld}
 </head>
 <body>
@@ -113,7 +113,7 @@ def header(lang, root, home, guides_link, path, alt_paths=None):
     alt = alt_paths or {l: path for l in LANGS}
     return f"""<header>
   <div class="container nav">
-    <a class="logo" href="{home}"><img src="{root}assets/logo.svg?v=2" alt="Logipont" height="34"></a>
+    <a class="logo" href="{home}"><img src="{root}assets/logo.svg?v=3" alt="Logipont" height="34"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
     <nav class="nav-links">
       <a href="{home}">{t["labels"]["back"]}</a>

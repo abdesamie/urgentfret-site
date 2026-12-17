@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Logipont">
-  <path d="M6 46 Q 22 8 38 46" fill="none" stroke="#ff7a00" stroke-width="6" stroke-linecap="round"/>
-  <path d="M2 52 H 42" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
-  <path d="M30 40 L 46 32 L 40 28" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
-  <text x="54" y="44" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#ffffff">Logi<tspan fill="#ff7a00">pont</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 64" role="img" aria-label="Logipont">
+  <path d="M6 44 Q 28 4 50 44" fill="none" stroke="#ff7a00" stroke-width="7" stroke-linecap="round"/>
+  <path d="M0 53 H 56" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <text x="70" y="44" font-family="Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.5" fill="#ffffff">Logi<tspan fill="#ff7a00">pont</tspan></text>
 </svg>
