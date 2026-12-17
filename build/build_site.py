@@ -12,6 +12,14 @@ WA = "https://wa.me/212600000000"
 LANGS = ["fr", "en", "es"]
 CONTENT = {"fr": content_fr, "en": content_en, "es": content_es}
 
+UPDATED = "2026-12-17"
+REVIEWED = False
+BYLINE = {
+    "fr": ("Équipe UrgentFret, Tanger", "Mis à jour le 17 décembre 2026"),
+    "en": ("UrgentFret team, Tangier", "Updated December 17, 2026"),
+    "es": ("Equipo UrgentFret, Tánger", "Actualizado el 17 de diciembre de 2026"),
+}
+
 ROUTES = [
     {"slug": "tanger-algesiras", "from": "Tanger", "to": {"fr": "Algésiras / Espagne", "en": "Algeciras / Spain", "es": "Algeciras / España"}},
     {"slug": "tanger-madrid", "from": "Tanger", "to": {"fr": "Madrid", "en": "Madrid", "es": "Madrid"}},
@@ -319,15 +327,19 @@ def article_page(lang, article):
     "description": "{html.escape(desc)}",
     "inLanguage": "{lang}",
     "author": {{ "@type": "Organization", "name": "UrgentFret" }},
+    "dateModified": "{UPDATED}",
     "url": "{DOMAIN}/{lang}/{path}"
   }}
   </script>"""
+    author, updated = BYLINE[lang]
+    review_note = "" if REVIEWED else "<!-- Contenu non relu par un professionnel : à vérifier avant publication -->\n"
     return head(lang, title, desc, path, ld, og_type="article") + header(lang, "../../../", "../../", "../", path) + f"""
-<main>
+{review_note}<main>
 <section class="hero">
   <div class="container">
     <h1>{html.escape(article["title"])}</h1>
     <p class="lead">{html.escape(desc)}</p>
+    <p class="badges"><span class="badge">{author}</span> <span class="badge">{updated}</span></p>
   </div>
 </section>
 <section>
@@ -363,6 +375,8 @@ def build():
             write(os.path.join(SITE, lang, "guides", article["slug"], "index.html"), article_page(lang, article))
             count += 1
     print("pages generated:", count)
+    if not REVIEWED:
+        print("warning: articles not reviewed by a professional:", sum(len(CONTENT[l].ARTICLES) for l in LANGS))
 
 
 def sitemap():
