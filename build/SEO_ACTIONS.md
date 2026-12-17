@@ -4,7 +4,7 @@ Ces actions demandent votre compte Google, votre validation ou des démarches au
 
 ## 1. Fiche Google Business Profile
 
-- Créez la fiche sur https://business.google.com avec le nom « UrgentFret ».
+- Créez la fiche sur https://business.google.com avec le nom « Logipont ».
 - Catégorie principale : « Trucking company » (ou « Freight forwarding service »). Catégories secondaires : « Logistics service », « Courier service ».
 - Adresse : celle de votre bureau à Tanger. Google envoie un code par courrier ou par téléphone pour valider la fiche.
 - Site web : votre domaine réel, une fois publié.
@@ -12,13 +12,13 @@ Ces actions demandent votre compte Google, votre validation ou des démarches au
 - Photos réelles : bureau, équipe, véhicules partenaires (avec accord), zone de chargement.
 
 Description proposée (FR) :
-> UrgentFret identifie rapidement un transporteur disponible pour vos expéditions urgentes entre Tanger et l'Espagne, la France, la Belgique et l'Allemagne. Décrivez votre besoin en ligne ou par WhatsApp : nous vous mettons en relation avec un transporteur vérifié qui prend en charge l'opération.
+> Logipont identifie rapidement un transporteur disponible pour vos expéditions urgentes entre Tanger et l'Espagne, la France, la Belgique et l'Allemagne. Décrivez votre besoin en ligne ou par WhatsApp : nous vous mettons en relation avec un transporteur vérifié qui prend en charge l'opération.
 
 Description proposée (EN) :
-> UrgentFret quickly finds an available carrier for urgent shipments from Tangier to Spain, France, Belgium and Germany. Describe your need online or on WhatsApp: we match you with a vetted carrier who handles the operation.
+> Logipont quickly finds an available carrier for urgent shipments from Tangier to Spain, France, Belgium and Germany. Describe your need online or on WhatsApp: we match you with a vetted carrier who handles the operation.
 
 Description proposée (ES) :
-> UrgentFret encuentra rápidamente un transportista disponible para envíos urgentes desde Tánger a España, Francia, Bélgica y Alemania. Describa su necesidad en línea o por WhatsApp: le asignamos un transportista verificado que gestiona la operación.
+> Logipont encuentra rápidamente un transportista disponible para envíos urgentes desde Tánger a España, Francia, Bélgica y Alemania. Describa su necesidad en línea o por WhatsApp: le asignamos un transportista verificado que gestiona la operación.
 
 ## 2. Avis clients
 
@@ -40,7 +40,7 @@ Vérifiez à chaque fois que le lien est en `dofollow` si possible, et que l'ann
 
 ## 5. Liens depuis des partenaires
 
-- Demandez à chaque transporteur partenaire de mentionner UrgentFret sur son site ou sur son profil d'entreprise, avec un lien vers le site.
+- Demandez à chaque transporteur partenaire de mentionner Logipont sur son site ou sur son profil d'entreprise, avec un lien vers le site.
 - Proposez un court article invité ou une fiche partenaire réciproque.
 
 ## 6. Contrôles après publication

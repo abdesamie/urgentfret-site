@@ -17,9 +17,9 @@ UPDATED = "2026-12-17"
 NOINDEX = True
 REVIEWED = False
 BYLINE = {
-    "fr": ("Équipe UrgentFret, Tanger", "Mis à jour le 17 décembre 2026"),
-    "en": ("UrgentFret team, Tangier", "Updated December 17, 2026"),
-    "es": ("Equipo UrgentFret, Tánger", "Actualizado el 17 de diciembre de 2026"),
+    "fr": ("Équipe Logipont, Tanger", "Mis à jour le 17 décembre 2026"),
+    "en": ("Logipont team, Tangier", "Updated December 17, 2026"),
+    "es": ("Equipo Logipont, Tánger", "Actualizado el 17 de diciembre de 2026"),
 }
 
 ROUTES = [
@@ -34,7 +34,7 @@ T = {
     "fr": {
         "anchor": "#devis",
         "prefix": "Tanger → ",
-        "title": "Transport urgent Tanger → {to} | Transporteur disponible | UrgentFret",
+        "title": "Transport urgent Tanger → {to} | Transporteur disponible | Logipont",
         "desc": "Transport urgent de Tanger vers {to} : délais indicatifs, port et frontière, documents. Décrivez votre besoin, nous vous mettons en relation avec un transporteur disponible.",
         "h1": "Transport urgent de Tanger vers {to}",
         "lead": "Vous devez expédier rapidement de Tanger vers {to} ? Décrivez votre besoin : nous identifions un transporteur disponible sur ce trajet, qui vous contacte et prend en charge l'opération.",
@@ -50,7 +50,7 @@ T = {
     "en": {
         "anchor": "#request",
         "prefix": "Tangier → ",
-        "title": "Urgent transport Tangier → {to} | Available carrier | UrgentFret",
+        "title": "Urgent transport Tangier → {to} | Available carrier | Logipont",
         "desc": "Urgent transport from Tangier to {to}: indicative lead times, port and border, documents. Describe your need and we match you with an available carrier.",
         "h1": "Urgent transport from Tangier to {to}",
         "lead": "Need to ship quickly from Tangier to {to}? Describe your need: we identify a carrier available on this route, who contacts you and handles the operation.",
@@ -66,7 +66,7 @@ T = {
     "es": {
         "anchor": "#solicitud",
         "prefix": "Tánger → ",
-        "title": "Transporte urgente Tánger → {to} | Transportista disponible | UrgentFret",
+        "title": "Transporte urgente Tánger → {to} | Transportista disponible | Logipont",
         "desc": "Transporte urgente de Tánger a {to}: plazos orientativos, puerto y frontera, documentos. Describa su necesidad y le asignamos un transportista disponible.",
         "h1": "Transporte urgente de Tánger a {to}",
         "lead": "¿Necesita enviar rápidamente de Tánger a {to}? Describa su necesidad: identificamos un transportista disponible en esta ruta, que le contacta y gestiona la operación.",
@@ -113,7 +113,7 @@ def header(lang, root, home, guides_link, path, alt_paths=None):
     alt = alt_paths or {l: path for l in LANGS}
     return f"""<header>
   <div class="container nav">
-    <a class="logo" href="{home}"><img src="{root}assets/logo.svg" alt="UrgentFret" height="34"></a>
+    <a class="logo" href="{home}"><img src="{root}assets/logo.svg" alt="Logipont" height="34"></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-label="Menu">Menu</button>
     <nav class="nav-links">
       <a href="{home}">{t["labels"]["back"]}</a>
@@ -135,7 +135,7 @@ def footer(lang, root="../../"):
     return f"""<footer>
   <div class="container foot">
     <div>
-      <strong>UrgentFret</strong><br>
+      <strong>Logipont</strong><br>
       {t["footer"]}<br>
       <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:contact@example.com">contact@example.com</a>
     </div>
@@ -164,7 +164,7 @@ def route_page(lang, route):
     "@context": "https://schema.org",
     "@type": "Service",
     "name": "{html.escape(t["h1"].format(to=to))}",
-    "provider": {{ "@type": "Organization", "name": "UrgentFret" }},
+    "provider": {{ "@type": "Organization", "name": "Logipont" }},
     "areaServed": "{html.escape(to)}",
     "url": "{DOMAIN}/{lang}/{path}"
   }}
@@ -277,7 +277,7 @@ def guides_index(lang):
     t = T[lang]
     L = t["labels"]
     path = "guides/"
-    title = f"{L['guides']} | UrgentFret"
+    title = f"{L['guides']} | Logipont"
     desc = {
         "fr": "Guides pratiques pour les transports routiers entre le Maroc et l'Europe : documents, préparation d'une demande urgente, groupage, frontière et température dirigée.",
         "en": "Practical guides for road transport between Morocco and Europe: documents, urgent requests, groupage, border crossing and temperature-controlled transport.",
@@ -315,7 +315,7 @@ def article_page(lang, article):
     t = T[lang]
     L = t["labels"]
     path = f"guides/{article['slug']}/"
-    title = f"{article['title']} | UrgentFret"
+    title = f"{article['title']} | Logipont"
     desc = article["description"]
     body = []
     in_list = False
@@ -334,7 +334,7 @@ def article_page(lang, article):
     "headline": "{html.escape(article["title"])}",
     "description": "{html.escape(desc)}",
     "inLanguage": "{lang}",
-    "author": {{ "@type": "Organization", "name": "UrgentFret" }},
+    "author": {{ "@type": "Organization", "name": "Logipont" }},
     "dateModified": "{UPDATED}",
     "url": "{DOMAIN}/{lang}/{path}"
   }}
@@ -370,7 +370,7 @@ def legal_page(lang, kind):
     data = L[kind]
     slug = L["slug_legal"] if kind == "legal" else L["slug_privacy"]
     path = f"{slug}/"
-    title = f"{data['title']} | UrgentFret"
+    title = f"{data['title']} | Logipont"
     desc = data["sections"][0][1][0]
     body = []
     for heading, paras in data["sections"]:
