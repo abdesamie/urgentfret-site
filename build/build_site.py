@@ -102,7 +102,7 @@ def head(lang, title, desc, path, extra_ld="", og_type="website"):
   <meta property="og:url" content="{DOMAIN}/{lang}/{path}">
   <meta name="robots" content="{'noindex, nofollow' if NOINDEX else 'index, follow'}">
   <link rel="icon" type="image/svg+xml" href="{'../' * (path.count('/') + 1)}assets/icon.svg?v=3">
-  <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css">{extra_ld}
+  <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css?v=2">{extra_ld}
 </head>
 <body>
 """
