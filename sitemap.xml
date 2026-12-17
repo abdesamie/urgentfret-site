@@ -1,219 +1,219 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.com/fr/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
+    <loc>https://logiterranea.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/guides/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/"/>
+    <loc>https://logiterranea.com/fr/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/maroc-algesiras/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-algesiras/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-algesiras/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-algesiras/"/>
+    <loc>https://logiterranea.com/fr/maroc-algesiras/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-algesiras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-algesiras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-algesiras/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/maroc-madrid/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-madrid/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-madrid/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-madrid/"/>
+    <loc>https://logiterranea.com/fr/maroc-madrid/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-madrid/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-madrid/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-madrid/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/maroc-france/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-france/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-france/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-france/"/>
+    <loc>https://logiterranea.com/fr/maroc-france/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-france/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-france/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-france/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/maroc-belgique/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-belgique/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-belgique/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-belgique/"/>
+    <loc>https://logiterranea.com/fr/maroc-belgique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-belgique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-belgique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-belgique/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/maroc-allemagne/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-allemagne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-allemagne/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-allemagne/"/>
+    <loc>https://logiterranea.com/fr/maroc-allemagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-allemagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-allemagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-allemagne/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/guides/documents-transport-maroc-espagne/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/documents-transport-maroc-espagne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/documents-transport-maroc-espagne/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/documents-transport-maroc-espagne/"/>
+    <loc>https://logiterranea.com/fr/guides/documents-transport-maroc-espagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/documents-transport-maroc-espagne/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/guides/preparer-transport-urgent/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/preparer-transport-urgent/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/preparer-transport-urgent/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/preparer-transport-urgent/"/>
+    <loc>https://logiterranea.com/fr/guides/preparer-transport-urgent/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/preparer-transport-urgent/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/guides/groupage-ou-camion-complet/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/groupage-ou-camion-complet/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/groupage-ou-camion-complet/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/groupage-ou-camion-complet/"/>
+    <loc>https://logiterranea.com/fr/guides/groupage-ou-camion-complet/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/groupage-ou-camion-complet/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/guides/frontiere-et-delais-tanger-med/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/frontiere-et-delais-tanger-med/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/frontiere-et-delais-tanger-med/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/frontiere-et-delais-tanger-med/"/>
+    <loc>https://logiterranea.com/fr/guides/frontiere-et-delais-tanger-med/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/frontiere-et-delais-tanger-med/"/>
   </url>
   <url>
-    <loc>https://example.com/fr/guides/transport-temperature-dirigee/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/transport-temperature-dirigee/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/transport-temperature-dirigee/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/transport-temperature-dirigee/"/>
+    <loc>https://logiterranea.com/fr/guides/transport-temperature-dirigee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/transport-temperature-dirigee/"/>
   </url>
   <url>
-    <loc>https://example.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
+    <loc>https://logiterranea.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/"/>
   </url>
   <url>
-    <loc>https://example.com/en/guides/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/"/>
+    <loc>https://logiterranea.com/en/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/"/>
   </url>
   <url>
-    <loc>https://example.com/en/maroc-algesiras/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-algesiras/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-algesiras/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-algesiras/"/>
+    <loc>https://logiterranea.com/en/maroc-algesiras/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-algesiras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-algesiras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-algesiras/"/>
   </url>
   <url>
-    <loc>https://example.com/en/maroc-madrid/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-madrid/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-madrid/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-madrid/"/>
+    <loc>https://logiterranea.com/en/maroc-madrid/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-madrid/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-madrid/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-madrid/"/>
   </url>
   <url>
-    <loc>https://example.com/en/maroc-france/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-france/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-france/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-france/"/>
+    <loc>https://logiterranea.com/en/maroc-france/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-france/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-france/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-france/"/>
   </url>
   <url>
-    <loc>https://example.com/en/maroc-belgique/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-belgique/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-belgique/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-belgique/"/>
+    <loc>https://logiterranea.com/en/maroc-belgique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-belgique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-belgique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-belgique/"/>
   </url>
   <url>
-    <loc>https://example.com/en/maroc-allemagne/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-allemagne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-allemagne/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-allemagne/"/>
+    <loc>https://logiterranea.com/en/maroc-allemagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-allemagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-allemagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-allemagne/"/>
   </url>
   <url>
-    <loc>https://example.com/en/guides/documents-transport-maroc-espagne/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/documents-transport-maroc-espagne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/documents-transport-maroc-espagne/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/documents-transport-maroc-espagne/"/>
+    <loc>https://logiterranea.com/en/guides/documents-transport-maroc-espagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/documents-transport-maroc-espagne/"/>
   </url>
   <url>
-    <loc>https://example.com/en/guides/preparer-transport-urgent/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/preparer-transport-urgent/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/preparer-transport-urgent/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/preparer-transport-urgent/"/>
+    <loc>https://logiterranea.com/en/guides/preparer-transport-urgent/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/preparer-transport-urgent/"/>
   </url>
   <url>
-    <loc>https://example.com/en/guides/groupage-ou-camion-complet/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/groupage-ou-camion-complet/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/groupage-ou-camion-complet/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/groupage-ou-camion-complet/"/>
+    <loc>https://logiterranea.com/en/guides/groupage-ou-camion-complet/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/groupage-ou-camion-complet/"/>
   </url>
   <url>
-    <loc>https://example.com/en/guides/frontiere-et-delais-tanger-med/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/frontiere-et-delais-tanger-med/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/frontiere-et-delais-tanger-med/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/frontiere-et-delais-tanger-med/"/>
+    <loc>https://logiterranea.com/en/guides/frontiere-et-delais-tanger-med/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/frontiere-et-delais-tanger-med/"/>
   </url>
   <url>
-    <loc>https://example.com/en/guides/transport-temperature-dirigee/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/transport-temperature-dirigee/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/transport-temperature-dirigee/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/transport-temperature-dirigee/"/>
+    <loc>https://logiterranea.com/en/guides/transport-temperature-dirigee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/transport-temperature-dirigee/"/>
   </url>
   <url>
-    <loc>https://example.com/es/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/"/>
+    <loc>https://logiterranea.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/"/>
   </url>
   <url>
-    <loc>https://example.com/es/guides/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/"/>
+    <loc>https://logiterranea.com/es/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/"/>
   </url>
   <url>
-    <loc>https://example.com/es/maroc-algesiras/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-algesiras/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-algesiras/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-algesiras/"/>
+    <loc>https://logiterranea.com/es/maroc-algesiras/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-algesiras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-algesiras/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-algesiras/"/>
   </url>
   <url>
-    <loc>https://example.com/es/maroc-madrid/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-madrid/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-madrid/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-madrid/"/>
+    <loc>https://logiterranea.com/es/maroc-madrid/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-madrid/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-madrid/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-madrid/"/>
   </url>
   <url>
-    <loc>https://example.com/es/maroc-france/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-france/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-france/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-france/"/>
+    <loc>https://logiterranea.com/es/maroc-france/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-france/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-france/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-france/"/>
   </url>
   <url>
-    <loc>https://example.com/es/maroc-belgique/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-belgique/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-belgique/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-belgique/"/>
+    <loc>https://logiterranea.com/es/maroc-belgique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-belgique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-belgique/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-belgique/"/>
   </url>
   <url>
-    <loc>https://example.com/es/maroc-allemagne/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/maroc-allemagne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/maroc-allemagne/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/maroc-allemagne/"/>
+    <loc>https://logiterranea.com/es/maroc-allemagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/maroc-allemagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/maroc-allemagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/maroc-allemagne/"/>
   </url>
   <url>
-    <loc>https://example.com/es/guides/documents-transport-maroc-espagne/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/documents-transport-maroc-espagne/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/documents-transport-maroc-espagne/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/documents-transport-maroc-espagne/"/>
+    <loc>https://logiterranea.com/es/guides/documents-transport-maroc-espagne/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/documents-transport-maroc-espagne/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/documents-transport-maroc-espagne/"/>
   </url>
   <url>
-    <loc>https://example.com/es/guides/preparer-transport-urgent/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/preparer-transport-urgent/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/preparer-transport-urgent/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/preparer-transport-urgent/"/>
+    <loc>https://logiterranea.com/es/guides/preparer-transport-urgent/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/preparer-transport-urgent/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/preparer-transport-urgent/"/>
   </url>
   <url>
-    <loc>https://example.com/es/guides/groupage-ou-camion-complet/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/groupage-ou-camion-complet/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/groupage-ou-camion-complet/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/groupage-ou-camion-complet/"/>
+    <loc>https://logiterranea.com/es/guides/groupage-ou-camion-complet/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/groupage-ou-camion-complet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/groupage-ou-camion-complet/"/>
   </url>
   <url>
-    <loc>https://example.com/es/guides/frontiere-et-delais-tanger-med/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/frontiere-et-delais-tanger-med/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/frontiere-et-delais-tanger-med/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/frontiere-et-delais-tanger-med/"/>
+    <loc>https://logiterranea.com/es/guides/frontiere-et-delais-tanger-med/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/frontiere-et-delais-tanger-med/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/frontiere-et-delais-tanger-med/"/>
   </url>
   <url>
-    <loc>https://example.com/es/guides/transport-temperature-dirigee/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://example.com/fr/guides/transport-temperature-dirigee/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://example.com/en/guides/transport-temperature-dirigee/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://example.com/es/guides/transport-temperature-dirigee/"/>
+    <loc>https://logiterranea.com/es/guides/transport-temperature-dirigee/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/transport-temperature-dirigee/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/transport-temperature-dirigee/"/>
   </url>
 </urlset>

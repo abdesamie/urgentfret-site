@@ -8,7 +8,7 @@ import content_fr, content_en, content_es
 from legal import LEGAL, DATE as LEGAL_DATE
 
 SITE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-DOMAIN = "https://example.com"
+DOMAIN = "https://logiterranea.com"
 WA = "https://wa.me/33751288677"
 LANGS = ["fr", "en", "es"]
 CITIES = {
@@ -19,7 +19,7 @@ CITIES = {
 CONTENT = {"fr": content_fr, "en": content_en, "es": content_es}
 
 UPDATED = "2026-12-17"
-NOINDEX = True
+NOINDEX = False
 REVIEWED = False
 BYLINE = {
     "fr": ("Équipe Logiterranea, Tanger", "Mis à jour le 17 décembre 2026"),
