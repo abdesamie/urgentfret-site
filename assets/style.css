@@ -17,6 +17,7 @@ a { color: var(--primary); }
 
 header { background: var(--dark); color: #fff; position: sticky; top: 0; z-index: 10; }
 .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; gap: 16px; flex-wrap: wrap; }
+.logo img { display: block; }
 .logo { color: #fff; font-weight: 800; text-decoration: none; font-size: 1.3rem; }
 .logo span { color: var(--accent); }
 .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
