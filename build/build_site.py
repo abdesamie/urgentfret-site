@@ -9,7 +9,7 @@ from legal import LEGAL, DATE as LEGAL_DATE
 
 SITE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DOMAIN = "https://example.com"
-WA = "https://wa.me/212600000000"
+WA = "https://wa.me/33751288677"
 LANGS = ["fr", "en", "es"]
 CONTENT = {"fr": content_fr, "en": content_en, "es": content_es}
 
@@ -136,7 +136,7 @@ def footer(lang, root="../../"):
     <div>
       <strong>UrgentFret</strong><br>
       {t["footer"]}<br>
-      <a href="tel:+212600000000">+212 6 00 00 00 00</a> · <a href="mailto:contact@example.com">contact@example.com</a>
+      <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:contact@example.com">contact@example.com</a>
     </div>
     <div>
       <a href="{root}{lang}/{L["slug_legal"]}/">{L["label_legal"]}</a> · <a href="{root}{lang}/{L["slug_privacy"]}/">{L["label_privacy"]}</a>

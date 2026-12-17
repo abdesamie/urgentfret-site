@@ -13,7 +13,7 @@ LEGAL = {
                 ("Éditeur du site", [
                     "UrgentFret, [forme juridique à compléter], au capital de [montant], siège social : [adresse complète], Tanger, Maroc.",
                     "Registre de commerce : [numéro] · ICE : [numéro] · Identifiant fiscal : [numéro].",
-                    "Téléphone : +212 6 00 00 00 00 · E-mail : contact@example.com.",
+                    "Téléphone : +33 751288677 · E-mail : contact@example.com.",
                     "Directeur de la publication : [nom du gérant].",
                 ]),
                 ("Hébergement", [
@@ -66,7 +66,7 @@ LEGAL = {
                 ("Publisher", [
                     "UrgentFret, [legal form to complete], share capital [amount], registered office: [full address], Tangier, Morocco.",
                     "Trade register: [number] · ICE: [number] · Tax ID: [number].",
-                    "Phone: +212 6 00 00 00 00 · Email: contact@example.com.",
+                    "Phone: +33 751288677 · Email: contact@example.com.",
                     "Publication director: [manager's name].",
                 ]),
                 ("Hosting", [
@@ -119,7 +119,7 @@ LEGAL = {
                 ("Editor del sitio", [
                     "UrgentFret, [forma jurídica por completar], capital social [importe], domicilio social: [dirección completa], Tánger, Marruecos.",
                     "Registro mercantil: [número] · ICE: [número] · Identificación fiscal: [número].",
-                    "Teléfono: +212 6 00 00 00 00 · Correo electrónico: contact@example.com.",
+                    "Teléfono: +33 751288677 · Correo electrónico: contact@example.com.",
                     "Director de la publicación: [nombre del gerente].",
                 ]),
                 ("Alojamiento", [
