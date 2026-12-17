@@ -11,6 +11,11 @@ SITE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 DOMAIN = "https://example.com"
 WA = "https://wa.me/33751288677"
 LANGS = ["fr", "en", "es"]
+CITIES = {
+    "fr": ["Casablanca", "Rabat", "Marrakech", "Agadir", "Fès", "Meknès", "Oujda", "Tétouan", "Tanger"],
+    "en": ["Casablanca", "Rabat", "Marrakech", "Agadir", "Fez", "Meknes", "Oujda", "Tetouan", "Tangier"],
+    "es": ["Casablanca", "Rabat", "Marrakech", "Agadir", "Fez", "Mequinez", "Ujda", "Tetuán", "Tánger"],
+}
 CONTENT = {"fr": content_fr, "en": content_en, "es": content_es}
 
 UPDATED = "2026-12-17"
@@ -23,61 +28,64 @@ BYLINE = {
 }
 
 ROUTES = [
-    {"slug": "tanger-algesiras", "from": "Tanger", "to": {"fr": "Algésiras / Espagne", "en": "Algeciras / Spain", "es": "Algeciras / España"}},
-    {"slug": "tanger-madrid", "from": "Tanger", "to": {"fr": "Madrid", "en": "Madrid", "es": "Madrid"}},
-    {"slug": "tanger-france", "from": "Tanger", "to": {"fr": "France", "en": "France", "es": "Francia"}},
-    {"slug": "tanger-belgique", "from": "Tanger", "to": {"fr": "Belgique", "en": "Belgium", "es": "Bélgica"}},
-    {"slug": "tanger-allemagne", "from": "Tanger", "to": {"fr": "Allemagne", "en": "Germany", "es": "Alemania"}},
+    {"slug": "maroc-algesiras", "from": "Maroc", "to": {"fr": "Algésiras / Espagne", "en": "Algeciras / Spain", "es": "Algeciras / España"}},
+    {"slug": "maroc-madrid", "from": "Maroc", "to": {"fr": "Madrid", "en": "Madrid", "es": "Madrid"}},
+    {"slug": "maroc-france", "from": "Maroc", "to": {"fr": "France", "en": "France", "es": "Francia"}},
+    {"slug": "maroc-belgique", "from": "Maroc", "to": {"fr": "Belgique", "en": "Belgium", "es": "Bélgica"}},
+    {"slug": "maroc-allemagne", "from": "Maroc", "to": {"fr": "Allemagne", "en": "Germany", "es": "Alemania"}},
 ]
 
 T = {
     "fr": {
         "anchor": "#devis",
-        "prefix": "Tanger → ",
-        "title": "Transport urgent Tanger → {to} | Transporteur disponible | Logipont",
-        "desc": "Transport urgent de Tanger vers {to} : délais indicatifs, port et frontière, documents. Décrivez votre besoin, nous vous mettons en relation avec un transporteur disponible.",
-        "h1": "Transport urgent de Tanger vers {to}",
-        "lead": "Vous devez expédier rapidement de Tanger vers {to} ? Décrivez votre besoin : nous identifions un transporteur disponible sur ce trajet, qui vous contacte et prend en charge l'opération.",
+        "prefix": "Maroc → ",
+        "title": "Transport urgent du Maroc vers {to} | Transporteur disponible | Logipont",
+        "desc": "Transport urgent du Maroc vers {to} : chargement à Casablanca, Agadir, Marrakech, Fès, Tanger et ailleurs, sortie principale Tanger Med. Décrivez votre besoin, nous vous mettons en relation avec un transporteur disponible.",
+        "h1": "Transport urgent du Maroc vers {to}",
+        "lead": "Vous devez expédier rapidement du Maroc vers {to} ? Décrivez votre besoin : nous identifions un transporteur disponible sur ce trajet, qui vous contacte et prend en charge l'opération.",
         "h2a": "Ce qui est inclus",
-        "a": ["Identification d'un transporteur disponible sur le trajet Tanger → {to}", "Transporteur dont les autorisations et l'assurance ont été vérifiées", "Choix entre camion complet, groupage express et température dirigée", "Prix proposé avant toute confirmation"],
-        "labels": {"ports": "Port et passage de frontière", "goods": "Marchandises fréquentes", "prep": "Préparer votre demande", "timing": "Délais", "docs": "Documents généralement nécessaires", "faq": "Questions fréquentes", "guides": "Guides pratiques", "all": "Tous les guides", "other": "Autres trajets", "back": "Retour à l'accueil", "cta": "Demander un transporteur pour {to}", "cta_wa": "Écrire sur WhatsApp", "more": "Lire le guide", "cta_generic": "Demander un transporteur"},
+        "a": ["Identification d'un transporteur disponible sur le trajet Maroc → {to}", "Transporteur dont les autorisations et l'assurance ont été vérifiées", "Choix entre camion complet, groupage express et température dirigée", "Prix proposé avant toute confirmation"],
+        "labels": {"ports": "Port et passage de frontière", "goods": "Marchandises fréquentes", "prep": "Préparer votre demande", "timing": "Délais", "docs": "Documents généralement nécessaires", "faq": "Questions fréquentes", "guides": "Guides pratiques", "all": "Tous les guides", "other": "Autres trajets", "back": "Retour à l'accueil", "cta": "Demander un transporteur pour {to}", "cta_wa": "Écrire sur WhatsApp", "more": "Lire le guide", "cta_generic": "Demander un transporteur", "origins": "Départs depuis tout le Maroc"},
         "docs": ["Facture commerciale et liste de colisage", "Documents de transport routier international (lettre de voiture CMR)", "Éléments douaniers, traités par le transporteur ou ses partenaires agréés"],
         "home": "../",
         "guides_home": "../guides/",
         "footer": "Tanger, Maroc",
         "wrap": "Tous les délais sont indicatifs et confirmés avant le départ.",
+        "origins_note": "Chargement dans les principales villes du Maroc : Casablanca, Rabat, Marrakech, Agadir, Fès, Meknès, Oujda, Tétouan et Tanger. La sortie principale est Tanger Med ; selon la destination, d'autres ports peuvent être utilisés.",
     },
     "en": {
         "anchor": "#request",
-        "prefix": "Tangier → ",
-        "title": "Urgent transport Tangier → {to} | Available carrier | Logipont",
-        "desc": "Urgent transport from Tangier to {to}: indicative lead times, port and border, documents. Describe your need and we match you with an available carrier.",
-        "h1": "Urgent transport from Tangier to {to}",
-        "lead": "Need to ship quickly from Tangier to {to}? Describe your need: we identify a carrier available on this route, who contacts you and handles the operation.",
+        "prefix": "Morocco → ",
+        "title": "Urgent transport from Morocco to {to} | Available carrier | Logipont",
+        "desc": "Urgent transport from Morocco to {to}: loading in Casablanca, Agadir, Marrakech, Fez, Tangier and elsewhere, main exit Tangier Med. Describe your need and we match you with an available carrier.",
+        "h1": "Urgent transport from Morocco to {to}",
+        "lead": "Need to ship quickly from Morocco to {to}? Describe your need: we identify a carrier available on this route, who contacts you and handles the operation.",
         "h2a": "What is included",
-        "a": ["Matching with a carrier available on the Tangier → {to} route", "Carrier whose licences and insurance have been checked", "Choice of full truckload, express groupage or temperature-controlled transport", "Price shown before any confirmation"],
-        "labels": {"ports": "Port and border crossing", "goods": "Common goods", "prep": "Preparing your request", "timing": "Lead times", "docs": "Documents usually required", "faq": "Frequently asked questions", "guides": "Practical guides", "all": "All guides", "other": "Other routes", "back": "Back to home", "cta": "Request a carrier for {to}", "cta_wa": "Message us on WhatsApp", "more": "Read the guide", "cta_generic": "Request a carrier"},
+        "a": ["Matching with a carrier available on the Morocco → {to} route", "Carrier whose licences and insurance have been checked", "Choice of full truckload, express groupage or temperature-controlled transport", "Price shown before any confirmation"],
+        "labels": {"ports": "Port and border crossing", "goods": "Common goods", "prep": "Preparing your request", "timing": "Lead times", "docs": "Documents usually required", "faq": "Frequently asked questions", "guides": "Practical guides", "all": "All guides", "other": "Other routes", "back": "Back to home", "cta": "Request a carrier for {to}", "cta_wa": "Message us on WhatsApp", "more": "Read the guide", "cta_generic": "Request a carrier", "origins": "Departures from all over Morocco"},
         "docs": ["Commercial invoice and packing list", "International road transport documents (CMR consignment note)", "Customs elements, handled by the carrier or its licensed partners"],
         "home": "../",
         "guides_home": "../guides/",
         "footer": "Tangier, Morocco",
         "wrap": "All lead times are indicative and confirmed before departure.",
+        "origins_note": "Loading in Morocco's main cities: Casablanca, Rabat, Marrakech, Agadir, Fez, Meknes, Oujda, Tetouan and Tangier. The main exit is Tangier Med; depending on the destination, other ports may be used.",
     },
     "es": {
         "anchor": "#solicitud",
-        "prefix": "Tánger → ",
-        "title": "Transporte urgente Tánger → {to} | Transportista disponible | Logipont",
-        "desc": "Transporte urgente de Tánger a {to}: plazos orientativos, puerto y frontera, documentos. Describa su necesidad y le asignamos un transportista disponible.",
-        "h1": "Transporte urgente de Tánger a {to}",
-        "lead": "¿Necesita enviar rápidamente de Tánger a {to}? Describa su necesidad: identificamos un transportista disponible en esta ruta, que le contacta y gestiona la operación.",
+        "prefix": "Marruecos → ",
+        "title": "Transporte urgente de Marruecos a {to} | Transportista disponible | Logipont",
+        "desc": "Transporte urgente de Marruecos a {to}: carga en Casablanca, Agadir, Marrakech, Fez, Tánger y otras ciudades, salida principal Tanger Med. Describa su necesidad y le asignamos un transportista disponible.",
+        "h1": "Transporte urgente de Marruecos a {to}",
+        "lead": "¿Necesita enviar rápidamente desde Marruecos a {to}? Describa su necesidad: identificamos un transportista disponible en esta ruta, que le contacta y gestiona la operación.",
         "h2a": "Lo que incluye",
-        "a": ["Asignación de un transportista disponible en la ruta Tánger → {to}", "Transportista cuyas licencias y seguro han sido verificados", "Elección entre camión completo, agrupaje express y temperatura controlada", "Precio mostrado antes de cualquier confirmación"],
-        "labels": {"ports": "Puerto y paso de frontera", "goods": "Mercancía habitual", "prep": "Preparar su solicitud", "timing": "Plazos", "docs": "Documentos generalmente necesarios", "faq": "Preguntas frecuentes", "guides": "Guías prácticas", "all": "Todas las guías", "other": "Otras rutas", "back": "Volver al inicio", "cta": "Solicitar un transportista para {to}", "cta_wa": "Escribir por WhatsApp", "more": "Leer la guía", "cta_generic": "Solicitar un transportista"},
+        "a": ["Asignación de un transportista disponible en la ruta Marruecos → {to}", "Transportista cuyas licencias y seguro han sido verificados", "Elección entre camión completo, agrupaje express y temperatura controlada", "Precio mostrado antes de cualquier confirmación"],
+        "labels": {"ports": "Puerto y paso de frontera", "goods": "Mercancía habitual", "prep": "Preparar su solicitud", "timing": "Plazos", "docs": "Documentos generalmente necesarios", "faq": "Preguntas frecuentes", "guides": "Guías prácticas", "all": "Todas las guías", "other": "Otras rutas", "back": "Volver al inicio", "cta": "Solicitar un transportista para {to}", "cta_wa": "Escribir por WhatsApp", "more": "Leer la guía", "cta_generic": "Solicitar un transportista", "origins": "Salidas desde todo Marruecos"},
         "docs": ["Factura comercial y lista de empaque", "Documentos de transporte internacional por carretera (carta de porte CMR)", "Elementos aduaneros, gestionados por el transportista o sus agentes asociados"],
         "home": "../",
         "guides_home": "../guides/",
         "footer": "Tánger, Marruecos",
         "wrap": "Todos los plazos son orientativos y se confirman antes de la salida.",
+        "origins_note": "Carga en las principales ciudades de Marruecos: Casablanca, Rabat, Marrakech, Agadir, Fez, Mequinez, Ujda, Tetuán y Tánger. La salida principal es Tanger Med; según el destino, pueden utilizarse otros puertos.",
     },
 }
 
@@ -187,6 +195,7 @@ def route_page(lang, route):
     )
     docs = "\n".join(f"      <li>{d}</li>" for d in t["docs"])
     inc = "\n".join(f"      <li>{x.format(to=to)}</li>" for x in t["a"])
+    cities = " ".join(f'<span class="badge">{html.escape(x)}</span>' for x in CITIES[lang])
     return head(lang, title, desc, path, ld) + header(lang, depth, "../", "../guides/", path) + f"""
 <main>
 
@@ -195,7 +204,7 @@ def route_page(lang, route):
     <h1>{t["h1"].format(to=to)}</h1>
     <p class="lead">{t["lead"].format(to=to)}</p>
     <div class="actions">
-      <a class="btn" href="../?from={route["from"]}&to={to}{t["anchor"]}">{L["cta"].format(to=to)}</a>
+      <a class="btn" href="../?to={to}{t["anchor"]}">{L["cta"].format(to=to)}</a>
       <a class="btn btn-outline" href="{WA}" target="_blank" rel="noopener">{L["cta_wa"]}</a>
     </div>
   </div>
@@ -213,6 +222,9 @@ def route_page(lang, route):
 
 <section class="alt">
   <div class="container">
+    <h2>{L["origins"]}</h2>
+    <p class="sub">{t["origins_note"]}</p>
+    <p class="badges">{cities}</p>
     <h2>{L["ports"]}</h2>
     <p class="sub">{c["ports"]}</p>
     <h2>{L["goods"]}</h2>
