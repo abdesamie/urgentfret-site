@@ -165,13 +165,23 @@
             <label for="en-date">Requested date</label>
             <input id="en-date" name="date" type="date">
           </div>
-          <div>
-            <label for="en-from">Pickup city</label>
-            <input id="en-from" name="from" data-field="from" required placeholder="e.g. Tangier">
+          <div class="full address-field" data-address-field>
+            <label for="en-from">Full pickup address</label>
+            <input id="en-from" name="from" data-address data-field="from" required autocomplete="off" placeholder="e.g. Gzenaya industrial zone, Tangier">
+            <ul class="suggestions" hidden></ul>
+            <p class="address-status"></p>
+            <input type="hidden" name="from_verified" value="" data-verified>
+            <input type="hidden" name="from_coordinates" value="" data-coords>
+            <input type="hidden" name="from_display_name" value="" data-display>
           </div>
-          <div>
-            <label for="en-to">Delivery city</label>
-            <input id="en-to" name="to" data-field="to" required placeholder="e.g. Madrid">
+          <div class="full address-field" data-address-field>
+            <label for="en-to">Full delivery address</label>
+            <input id="en-to" name="to" data-address data-field="to" required autocomplete="off" placeholder="e.g. Calle Gran Vía, Madrid">
+            <ul class="suggestions" hidden></ul>
+            <p class="address-status"></p>
+            <input type="hidden" name="to_verified" value="" data-verified>
+            <input type="hidden" name="to_coordinates" value="" data-coords>
+            <input type="hidden" name="to_display_name" value="" data-display>
           </div>
           <div>
             <label for="en-type">Transport type</label>

@@ -26,6 +26,13 @@ header { background: var(--dark); color: #fff; position: sticky; top: 0; z-index
 .lang { display: flex; gap: 8px; }
 .trust-list { list-style: none; display: grid; gap: 12px; }
 .trust-list li::before { content: "✓ "; color: var(--accent); font-weight: 800; }
+.address-field { position: relative; }
+.suggestions { list-style: none; position: absolute; left: 0; right: 0; top: 100%; z-index: 5; background: #fff; border: 1px solid #d1d5db; border-radius: 10px; box-shadow: 0 8px 24px #13203a22; margin-top: 4px; overflow: hidden; }
+.suggestions[hidden] { display: none; }
+.suggestions button { width: 100%; text-align: left; background: #fff; border: 0; border-bottom: 1px solid #f1f5f9; padding: 10px 12px; font: inherit; font-size: .92rem; cursor: pointer; color: var(--text); }
+.suggestions button:hover, .suggestions button:focus { background: #fff7ed; outline: none; }
+.address-status { font-size: .85rem; color: var(--muted); margin-top: 6px; min-height: 1.2em; }
+.address-status:empty { display: none; }
 .note-box { background: #fff7ed; border-left: 4px solid var(--accent); padding: 14px 18px; border-radius: 10px; margin-top: 24px; }
 .lang a { color: #fff; border: 1px solid #ffffff55; padding: 3px 9px; border-radius: 8px; text-decoration: none; font-size: .85rem; }
 .lang a.active, .lang a:hover { background: var(--accent); border-color: var(--accent); }
