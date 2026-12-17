@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrgentFret</title>
+  <link rel="canonical" href="https://example.com/en/">
+  <meta http-equiv="refresh" content="0; url=./en/">
+  <script>
+    (function () {
+      var lang = (navigator.language || 'en').slice(0, 2);
+      var target = ['fr', 'es', 'en'].indexOf(lang) > -1 ? lang : 'en';
+      window.location.replace('./' + target + '/');
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirection / Redirection / Redirigiendo... <a href="./en/">en</a> · <a href="./fr/">fr</a> · <a href="./es/">es</a></p>
+</body>
+</html>
