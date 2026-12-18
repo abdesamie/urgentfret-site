@@ -132,4 +132,45 @@ ARTICLES = [
             ("p", "A refrigerated vehicle is scarcer and more expensive than a standard truck. Request your quote early, especially in peak production periods, and state your temperature requirement from the first exchange."),
         ],
     },
+    {
+        "slug": 'tanger-med-operations-et-flux',
+        "title": 'Tangier Med: operations, flows and waiting times',
+        "description": 'How the Tangier Med port works for trucks: checks, ferries to Spain, daily flows and the factors that change lead times.',
+        "body": [('p',
+          "Tangier Med is Morocco's main container port. It is also one of the most used exit points for trucks heading to Spain, then to France, Belgium and Germany. According to the 2025 results published "
+          'by the Tanger Med group, the complex handled 11.1 million TEU (twenty-foot equivalent units) and 535,203 international trucks, up 3.6% on 2024.'),
+         ('h2', 'How a truck goes through the port'),
+         ('ul',
+          ['Arrival and check of the vehicle and cargo documents at the port entrance.',
+           'Moroccan customs check: document review and, depending on the channel, a physical inspection of the goods.',
+           'Waiting in the parking areas, depending on the places available on the ferry or ro-ro vessel.',
+           'Loading for Algeciras. EU entry formalities are handled on arrival.',
+           'Departure towards the final destination, which the carrier completes up to delivery.']),
+         ('h2', 'Sailings and capacity'),
+         ('p',
+          'Crossings between Tangier Med and Algeciras are run by several operators. One of them operates four ro-pax vessels, with up to 20 departures a day and a stated maximum capacity of 900 trucks a '
+          'day. It also offers a ro-ro service for unaccompanied semi-trailers, up to 100 units per crossing. Capacity exists, but a place is never guaranteed on the same day: it depends on the season, the '
+          'weather and traffic.'),
+         ('h2', 'Why lead times vary'),
+         ('ul',
+          ['Peak traffic: end of month, public holidays and harvest seasons, when fresh produce arrives in large numbers.',
+           'The customs channel: a complete file clears faster than one that needs a physical inspection.',
+           'Ferry places: a missed crossing often adds several hours of waiting.',
+           'Congestion: periods of congestion at the port were reported in 2025.',
+           'Weather on the strait, which can delay or cancel crossings.']),
+         ('h2', 'Waiting times: what to know'),
+         ('p',
+          'There is no official average waiting time for the port. It depends on the day, the time, the customs channel and the crossing. We do not publish a general figure: the carrier gives you a precise '
+          'estimate after studying your request, based on the current situation.'),
+         ('p', 'To limit waiting, prepare the complete file before arrival at the port, give the expected arrival time and book the crossing as early as possible.'),
+         ('h2', 'Flows and logistics zone'),
+         ('p',
+          "The port is also a logistics platform. Transport, transit and warehousing operators are based in the complex's logistics zone. A truck can therefore load or unload close to the port, before or "
+          'after the crossing.'),
+         ('h2', 'Depending on your departure point'),
+         ('p',
+          'Goods loaded in Tangier go directly to the port. For a departure from Casablanca, Agadir, Fez or another city, the road journey to Tangier Med adds to the lead time. The carrier includes this '
+          'extra time in the estimate.'),
+         ('p', 'The information in this guide is general. Lead times and schedules are confirmed before departure.')],
+    },
 ]

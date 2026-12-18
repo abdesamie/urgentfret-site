@@ -73,6 +73,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/transport-temperature-dirigee/"/>
   </url>
   <url>
+    <loc>https://logiterranea.com/fr/guides/tanger-med-operations-et-flux/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/tanger-med-operations-et-flux/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/tanger-med-operations-et-flux/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/tanger-med-operations-et-flux/"/>
+  </url>
+  <url>
     <loc>https://logiterranea.com/en/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/"/>
@@ -145,6 +151,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/transport-temperature-dirigee/"/>
   </url>
   <url>
+    <loc>https://logiterranea.com/en/guides/tanger-med-operations-et-flux/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/tanger-med-operations-et-flux/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/tanger-med-operations-et-flux/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/tanger-med-operations-et-flux/"/>
+  </url>
+  <url>
     <loc>https://logiterranea.com/es/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/"/>
@@ -215,5 +227,11 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/transport-temperature-dirigee/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/transport-temperature-dirigee/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/transport-temperature-dirigee/"/>
+  </url>
+  <url>
+    <loc>https://logiterranea.com/es/guides/tanger-med-operations-et-flux/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://logiterranea.com/fr/guides/tanger-med-operations-et-flux/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://logiterranea.com/en/guides/tanger-med-operations-et-flux/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://logiterranea.com/es/guides/tanger-med-operations-et-flux/"/>
   </url>
 </urlset>

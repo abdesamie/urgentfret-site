@@ -132,4 +132,46 @@ ARTICLES = [
             ("p", "Un véhicule frigorifique est plus rare et plus coûteux qu'un camion standard. Demandez votre devis tôt, surtout en période de forte production, et précisez votre contrainte de température dès le premier échange."),
         ],
     },
+    {
+        "slug": 'tanger-med-operations-et-flux',
+        "title": "Tanger Med : opérations, flux et temps d'attente",
+        "description": "Comment fonctionne le port de Tanger Med pour les camions : contrôles, ferries vers l'Espagne, flux quotidiens et facteurs qui font varier les délais.",
+        "body": [('p',
+          "Tanger Med est le principal port à conteneurs du Maroc. C'est aussi l'un des points de sortie les plus utilisés pour les camions qui vont vers l'Espagne, puis vers la France, la Belgique et "
+          "l'Allemagne. Selon le bilan 2025 publié par le groupe Tanger Med, le complexe a traité 11,1 millions d'EVP (conteneurs équivalent vingt pieds) et 535 203 camions internationaux, soit une hausse "
+          'de 3,6 % par rapport à 2024.'),
+         ('h2', 'Comment un camion traverse le port'),
+         ('ul',
+          ["Arrivée et contrôle des documents du véhicule et de la marchandise à l'entrée du port.",
+           'Contrôle douanier marocain : vérification des documents et, selon le circuit, contrôle physique de la marchandise.',
+           'Attente sur les zones de stationnement, en fonction des places disponibles sur le ferry ou le navire ro-ro.',
+           "Embarquement vers Algésiras. Les formalités d'entrée dans l'Union européenne sont traitées à l'arrivée.",
+           "Sortie vers la destination finale, que le transporteur poursuit jusqu'à la livraison."]),
+         ('h2', 'Les liaisons maritimes et la capacité'),
+         ('p',
+          "Les traversées entre Tanger Med et Algésiras sont assurées par plusieurs opérateurs. Un d'entre eux exploite quatre navires ro-pax, avec jusqu'à 20 départs par jour et une capacité maximale "
+          "annoncée de 900 camions par jour. Il propose aussi un service ro-ro pour les semi-remorques non accompagnées, jusqu'à 100 unités par traversée. La capacité existe, mais une place n'est jamais "
+          'garantie le jour même : elle dépend de la saison, de la météo et du trafic.'),
+         ('h2', 'Pourquoi les délais varient'),
+         ('ul',
+          ['Les pics de trafic : fin de mois, périodes de fêtes et saisons agricoles, quand les produits frais arrivent en nombre.',
+           "Le circuit douanier : un dossier complet passe plus vite qu'un dossier qui demande une vérification physique.",
+           "Les places sur le ferry : une traversée manquée ajoute souvent plusieurs heures d'attente.",
+           "La congestion : des périodes d'encombrement ont été signalées au port en 2025.",
+           'La météo sur le détroit, qui peut retarder ou annuler des traversées.']),
+         ('h2', "Temps d'attente : ce qu'il faut savoir"),
+         ('p',
+          "Il n'existe pas de temps d'attente moyen officiel pour le port. Il dépend du jour, de l'horaire, du circuit douanier et de la traversée. Nous ne publions donc pas de chiffre général : le "
+          "transporteur vous donne une estimation précise après l'étude de votre demande, à partir de la situation du moment."),
+         ('p', "Pour limiter l'attente, préparez le dossier complet avant l'arrivée au port, indiquez l'horaire d'arrivée prévu et réservez la traversée le plus tôt possible."),
+         ('h2', 'Flux et zone logistique'),
+         ('p',
+          "Le port est aussi une plateforme logistique. Des opérateurs de transport, de transit et d'entreposage sont installés dans la zone logistique du complexe. Un camion peut donc charger ou décharger "
+          'à proximité du port, avant ou après la traversée.'),
+         ('h2', 'Selon votre point de départ'),
+         ('p',
+          "Une marchandise chargée à Tanger rejoint directement le port. Pour un départ de Casablanca, Agadir, Fès ou une autre ville, le trajet routier jusqu'à Tanger Med s'ajoute au délai. Ce temps "
+          "supplémentaire est pris en compte dans l'estimation du transporteur."),
+         ('p', 'Les informations de ce guide sont générales. Les délais et les horaires sont confirmés avant le départ.')],
+    },
 ]

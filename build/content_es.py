@@ -132,4 +132,46 @@ ARTICLES = [
             ("p", "Un vehículo frigorífico es más escaso y más caro que un camión estándar. Pida presupuesto con antelación, sobre todo en periodos de alta producción, e indique su requisito de temperatura desde el primer contacto."),
         ],
     },
+    {
+        "slug": 'tanger-med-operations-et-flux',
+        "title": 'Tanger Med: operaciones, flujos y tiempos de espera',
+        "description": 'Cómo funciona el puerto de Tanger Med para camiones: controles, ferris a España, flujos diarios y los factores que cambian los plazos.',
+        "body": [('p',
+          'Tanger Med es el principal puerto de contenedores de Marruecos. También es uno de los puntos de salida más utilizados por los camiones que se dirigen a España, y de ahí a Francia, Bélgica y '
+          'Alemania. Según el balance de 2025 publicado por el grupo Tanger Med, el complejo gestionó 11,1 millones de TEU (contenedores equivalentes de veinte pies) y 535 203 camiones internacionales, un '
+          '3,6 % más que en 2024.'),
+         ('h2', 'Cómo pasa un camión por el puerto'),
+         ('ul',
+          ['Llegada y control de los documentos del vehículo y de la mercancía en la entrada del puerto.',
+           'Control aduanero marroquí: revisión de documentos y, según el circuito, inspección física de la mercancía.',
+           'Espera en las zonas de estacionamiento, según las plazas disponibles en el ferri o el buque ro-ro.',
+           'Embarque hacia Algeciras. Las formalidades de entrada en la Unión Europea se tramitan a la llegada.',
+           'Salida hacia el destino final, que el transportista completa hasta la entrega.']),
+         ('h2', 'Travesías y capacidad'),
+         ('p',
+          'Las travesías entre Tanger Med y Algeciras las realizan varios operadores. Uno de ellos opera cuatro buques ro-pax, con hasta 20 salidas diarias y una capacidad máxima anunciada de 900 camiones '
+          'al día. También ofrece un servicio ro-ro para semirremolques no acompañados, de hasta 100 unidades por travesía. La capacidad existe, pero una plaza nunca está garantizada el mismo día: depende '
+          'de la temporada, del tiempo y del tráfico.'),
+         ('h2', 'Por qué varían los plazos'),
+         ('ul',
+          ['Picos de tráfico: final de mes, festivos y temporadas agrícolas, cuando llegan grandes volúmenes de productos frescos.',
+           'El circuito aduanero: un expediente completo se despacha más rápido que uno que requiere inspección física.',
+           'Plazas en el ferri: una travesía perdida suele añadir varias horas de espera.',
+           'Congestión: en 2025 se registraron periodos de congestión en el puerto.',
+           'El tiempo en el estrecho, que puede retrasar o cancelar travesías.']),
+         ('h2', 'Tiempos de espera: lo que conviene saber'),
+         ('p',
+          'No existe un tiempo de espera medio oficial para el puerto. Depende del día, de la hora, del circuito aduanero y de la travesía. Por eso no publicamos una cifra general: el transportista le da '
+          'una estimación precisa tras estudiar su solicitud, según la situación del momento.'),
+         ('p', 'Para limitar la espera, prepare el expediente completo antes de llegar al puerto, indique la hora prevista de llegada y reserve la travesía con la mayor antelación posible.'),
+         ('h2', 'Flujos y zona logística'),
+         ('p',
+          'El puerto es también una plataforma logística. En la zona logística del complejo se instalan operadores de transporte, transitario y almacenaje. Un camión puede cargar o descargar cerca del '
+          'puerto, antes o después de la travesía.'),
+         ('h2', 'Según su punto de salida'),
+         ('p',
+          'La mercancía cargada en Tánger va directamente al puerto. Para una salida desde Casablanca, Agadir, Fez u otra ciudad, el trayecto por carretera hasta Tanger Med se suma al plazo. El '
+          'transportista incluye este tiempo adicional en la estimación.'),
+         ('p', 'La información de esta guía es general. Los plazos y horarios se confirman antes de la salida.')],
+    },
 ]
