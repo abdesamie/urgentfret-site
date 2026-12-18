@@ -148,7 +148,7 @@ def footer(lang, root="../../"):
       <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:contact@logiterranea.com">contact@logiterranea.com</a>
     </div>
     <div>
-      <a href="{root}{lang}/{L["slug_legal"]}/">{L["label_legal"]}</a> · <a href="{root}{lang}/{L["slug_privacy"]}/">{L["label_privacy"]}</a>
+      <a href="{root}{lang}/{L["slug_legal"]}/">{L["label_legal"]}</a> · <a href="{root}{lang}/{L["slug_privacy"]}/">{L["label_privacy"]}</a> · <a href="{root}{lang}/{L["slug_terms"]}/">{L["label_terms"]}</a>
     </div>
   </div>
 </footer>
@@ -380,7 +380,7 @@ def article_page(lang, article):
 def legal_page(lang, kind):
     L = LEGAL[lang]
     data = L[kind]
-    slug = L["slug_legal"] if kind == "legal" else L["slug_privacy"]
+    slug = L[f"slug_{kind}"]
     path = f"{slug}/"
     title = f"{data['title']} | Logiterranea"
     desc = data["sections"][0][1][0]
@@ -389,7 +389,7 @@ def legal_page(lang, kind):
         body.append(f"    <h2>{html.escape(heading)}</h2>")
         for para in paras:
             body.append(f"    <p>{html.escape(para)}</p>")
-    alt = {l: f"{LEGAL[l]['slug_legal' if kind == 'legal' else 'slug_privacy']}/" for l in LANGS}
+    alt = {l: f"{LEGAL[l]['slug_' + kind]}/" for l in LANGS}
     return head(lang, title, desc[:155], path) + header(lang, "../../", "../", "../", path, alt) + f"""
 <main>
 <section class="hero">
@@ -428,6 +428,7 @@ def build():
         write(os.path.join(SITE, lang, "guides", "index.html"), guides_index(lang))
         write(os.path.join(SITE, lang, LEGAL[lang]["slug_legal"], "index.html"), legal_page(lang, "legal"))
         write(os.path.join(SITE, lang, LEGAL[lang]["slug_privacy"], "index.html"), legal_page(lang, "privacy"))
+        write(os.path.join(SITE, lang, LEGAL[lang]["slug_terms"], "index.html"), legal_page(lang, "terms"))
         count += 1
         for article in CONTENT[lang].ARTICLES:
             write(os.path.join(SITE, lang, "guides", article["slug"], "index.html"), article_page(lang, article))

@@ -161,3 +161,84 @@ LEGAL = {
         },
     },
 }
+
+TERMS = {
+    "fr": {
+        "label_terms": "Conditions de mise en relation",
+        "slug_terms": "conditions-de-mise-en-relation",
+        "terms": {
+            "title": "Conditions de mise en relation",
+            "sections": [
+                ("1. Rôle de Logiterranea", [
+                    "Logiterranea identifie un transporteur disponible à partir de votre demande et vous met en relation avec lui. Logiterranea n'est pas transporteur et n'exécute pas le transport : le transporteur est seul responsable de l'exécution de l'opération.",
+                ]),
+                ("2. Commission", [
+                    "Pour chaque opération conclue entre le client et un transporteur mis en relation par Logiterranea, le transporteur verse à Logiterranea une commission de [taux à confirmer] % du prix hors taxes convenu.",
+                ]),
+                ("3. Engagement de 24 mois", [
+                    "Pendant 24 mois à compter de la première mise en relation avec un transporteur, le client s'engage à passer par Logiterranea pour toute nouvelle opération avec ce transporteur, et à informer Logiterranea de toute opération conclue directement.",
+                    "Si une opération est conclue directement en violation de cet engagement, le client verse à Logiterranea une somme égale à la commission qui aurait été due, calculée sur le prix convenu [montant ou mode de calcul à confirmer].",
+                ]),
+                ("4. Acceptation", [
+                    "En cochant la case du formulaire de demande, le client accepte les présentes conditions. Logiterranea conserve la date et le contenu de cette acceptation.",
+                ]),
+                ("5. Droit applicable et litiges", [
+                    "[À compléter après avis d'un juriste : droit applicable, tribunal compétent.]",
+                ]),
+            ],
+        },
+    },
+    "en": {
+        "label_terms": "Matching terms",
+        "slug_terms": "matching-terms",
+        "terms": {
+            "title": "Matching terms",
+            "sections": [
+                ("1. Logiterranea's role", [
+                    "Logiterranea identifies an available carrier from your request and connects you with them. Logiterranea is not a carrier and does not carry out the transport: the carrier alone is responsible for performing the operation.",
+                ]),
+                ("2. Commission", [
+                    "For each operation concluded between the client and a carrier introduced by Logiterranea, the carrier pays Logiterranea a commission of [rate to be confirmed] % of the agreed price excluding VAT.",
+                ]),
+                ("3. 24-month commitment", [
+                    "For 24 months from the first introduction to a carrier, the client agrees to go through Logiterranea for any new operation with that carrier, and to inform Logiterranea of any operation concluded directly.",
+                    "If an operation is concluded directly in breach of this commitment, the client pays Logiterranea an amount equal to the commission that would have been due, calculated on the agreed price [amount or calculation method to be confirmed].",
+                ]),
+                ("4. Acceptance", [
+                    "By ticking the box on the request form, the client accepts these terms. Logiterranea keeps the date and content of this acceptance.",
+                ]),
+                ("5. Governing law and disputes", [
+                    "[To be completed after legal advice: applicable law, competent court.]",
+                ]),
+            ],
+        },
+    },
+    "es": {
+        "label_terms": "Condiciones de intermediación",
+        "slug_terms": "condiciones-de-intermediacion",
+        "terms": {
+            "title": "Condiciones de intermediación",
+            "sections": [
+                ("1. Función de Logiterranea", [
+                    "Logiterranea identifica un transportista disponible a partir de su solicitud y le pone en contacto con él. Logiterranea no es transportista ni ejecuta el transporte: el transportista es el único responsable de la ejecución de la operación.",
+                ]),
+                ("2. Comisión", [
+                    "Por cada operación concluida entre el cliente y un transportista presentado por Logiterranea, el transportista abona a Logiterranea una comisión del [tipo a confirmar] % del precio acordado sin IVA.",
+                ]),
+                ("3. Compromiso de 24 meses", [
+                    "Durante 24 meses desde la primera presentación a un transportista, el cliente se compromete a pasar por Logiterranea para cualquier nueva operación con ese transportista, y a informar a Logiterranea de cualquier operación concluida directamente.",
+                    "Si una operación se concluye directamente incumpliendo este compromiso, el cliente abona a Logiterranea una cantidad igual a la comisión que habría correspondido, calculada sobre el precio acordado [importe o método de cálculo a confirmar].",
+                ]),
+                ("4. Aceptación", [
+                    "Al marcar la casilla del formulario de solicitud, el cliente acepta estas condiciones. Logiterranea conserva la fecha y el contenido de esta aceptación.",
+                ]),
+                ("5. Ley aplicable y litigios", [
+                    "[Por completar tras el asesoramiento de un abogado: ley aplicable, tribunal competente.]",
+                ]),
+            ],
+        },
+    },
+}
+
+for _l in LEGAL:
+    LEGAL[_l].update(TERMS[_l])
