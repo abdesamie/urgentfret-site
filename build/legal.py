@@ -183,7 +183,7 @@ TERMS = {
                     "En cochant la case du formulaire de demande, le client accepte les présentes conditions. Logiterranea conserve la date et le contenu de cette acceptation.",
                 ]),
                 ("5. Droit applicable et litiges", [
-                    "[À compléter après avis d'un juriste : droit applicable, tribunal compétent.]",
+                    "Les présentes conditions sont régies par le droit marocain. Tout litige relatif à leur exécution relève de la compétence des tribunaux de Tanger, Maroc.",
                 ]),
             ],
         },
@@ -208,7 +208,7 @@ TERMS = {
                     "By ticking the box on the request form, the client accepts these terms. Logiterranea keeps the date and content of this acceptance.",
                 ]),
                 ("5. Governing law and disputes", [
-                    "[To be completed after legal advice: applicable law, competent court.]",
+                    "These terms are governed by Moroccan law. Any dispute relating to their performance falls under the jurisdiction of the courts of Tangier, Morocco.",
                 ]),
             ],
         },
@@ -233,7 +233,7 @@ TERMS = {
                     "Al marcar la casilla del formulario de solicitud, el cliente acepta estas condiciones. Logiterranea conserva la fecha y el contenido de esta aceptación.",
                 ]),
                 ("5. Ley aplicable y litigios", [
-                    "[Por completar tras el asesoramiento de un abogado: ley aplicable, tribunal competente.]",
+                    "Estas condiciones se rigen por el derecho marroquí. Cualquier litigio relativo a su ejecución corresponde a los tribunales de Tánger, Marruecos.",
                 ]),
             ],
         },
