@@ -13,7 +13,7 @@ LEGAL = {
                 ("Éditeur du site", [
                     "Logiterranea, [forme juridique à compléter], au capital de [montant], siège social : [adresse complète], Tanger, Maroc.",
                     "Registre de commerce : [numéro] · ICE : [numéro] · Identifiant fiscal : [numéro].",
-                    "Téléphone : +33 751288677 · E-mail : harish.abhijeet@gmail.com.",
+                    "Téléphone : +33 751288677 · E-mail : contact@logiterranea.com.",
                     "Directeur de la publication : [nom du gérant].",
                 ]),
                 ("Hébergement", [
@@ -45,7 +45,7 @@ LEGAL = {
                     "Vos données sont conservées le temps nécessaire au traitement de votre demande, puis supprimées ou anonymisées dans un délai de [durée à définir].",
                 ]),
                 ("Vos droits", [
-                    "Vous pouvez demander l'accès, la rectification, la suppression ou la limitation de vos données, et vous opposer à leur traitement, en écrivant à harish.abhijeet@gmail.com.",
+                    "Vous pouvez demander l'accès, la rectification, la suppression ou la limitation de vos données, et vous opposer à leur traitement, en écrivant à contact@logiterranea.com.",
                     "Pour les personnes résidant au Maroc, ces droits relèvent de la loi n° 09-08 et de la CNDP. Pour les personnes résidant dans l'Union européenne, ils relèvent du RGPD.",
                 ]),
                 ("Sécurité", [
@@ -66,7 +66,7 @@ LEGAL = {
                 ("Publisher", [
                     "Logiterranea, [legal form to complete], share capital [amount], registered office: [full address], Tangier, Morocco.",
                     "Trade register: [number] · ICE: [number] · Tax ID: [number].",
-                    "Phone: +33 751288677 · Email: harish.abhijeet@gmail.com.",
+                    "Phone: +33 751288677 · Email: contact@logiterranea.com.",
                     "Publication director: [manager's name].",
                 ]),
                 ("Hosting", [
@@ -98,7 +98,7 @@ LEGAL = {
                     "Your data is kept as long as needed to process your request, then deleted or anonymised within [period to define].",
                 ]),
                 ("Your rights", [
-                    "You may request access, correction, deletion or restriction of your data, and object to its processing, by writing to harish.abhijeet@gmail.com.",
+                    "You may request access, correction, deletion or restriction of your data, and object to its processing, by writing to contact@logiterranea.com.",
                     "For people living in Morocco, these rights fall under Law No. 09-08 and the CNDP. For people living in the European Union, they fall under the GDPR.",
                 ]),
                 ("Security", [
@@ -119,7 +119,7 @@ LEGAL = {
                 ("Editor del sitio", [
                     "Logiterranea, [forma jurídica por completar], capital social [importe], domicilio social: [dirección completa], Tánger, Marruecos.",
                     "Registro mercantil: [número] · ICE: [número] · Identificación fiscal: [número].",
-                    "Teléfono: +33 751288677 · Correo electrónico: harish.abhijeet@gmail.com.",
+                    "Teléfono: +33 751288677 · Correo electrónico: contact@logiterranea.com.",
                     "Director de la publicación: [nombre del gerente].",
                 ]),
                 ("Alojamiento", [
@@ -151,7 +151,7 @@ LEGAL = {
                     "Sus datos se conservan el tiempo necesario para tramitar su solicitud y después se suprimen o anonimizan en un plazo de [periodo por definir].",
                 ]),
                 ("Sus derechos", [
-                    "Puede solicitar el acceso, la rectificación, la supresión o la limitación de sus datos, y oponerse a su tratamiento, escribiendo a harish.abhijeet@gmail.com.",
+                    "Puede solicitar el acceso, la rectificación, la supresión o la limitación de sus datos, y oponerse a su tratamiento, escribiendo a contact@logiterranea.com.",
                     "Para las personas residentes en Marruecos, estos derechos se rigen por la ley n.º 09-08 y la CNDP. Para las personas residentes en la Unión Europea, por el RGPD.",
                 ]),
                 ("Seguridad", [
