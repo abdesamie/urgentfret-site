@@ -105,20 +105,6 @@ ARTICLES = [
         ],
     },
     {
-        "slug": "frontiere-et-delais-tanger-med",
-        "title": "Ce qui allonge les délais à Tanger Med",
-        "description": "Les principales causes de retard pour un camion qui passe par Tanger Med et comment les anticiper.",
-        "body": [
-            ("p", "Tanger Med est le passage obligé de la plupart des expéditions routières entre le Maroc et l'Europe. Ce passage est efficace, mais il comporte des étapes dont la durée varie. Les connaître aide à planifier une livraison réaliste."),
-            ("h2", "Les causes de retard les plus fréquentes"),
-            ("ul", ["Une traversée maritime complète ou décalée, qui oblige à attendre le départ suivant.", "Un dossier documentaire incomplet ou incohérent entre les documents.", "Une marchandise qui nécessite un contrôle supplémentaire.", "Un chauffeur qui doit prendre son repos réglementaire avant la suite du trajet."]),
-            ("h2", "Comment anticiper"),
-            ("p", "Déposez votre demande avec les documents complets dès le départ. Précisez l'adresse exacte du destinataire et ses horaires de réception. Pour une livraison à date fixe, prévoyez une marge plutôt qu'un délai juste."),
-            ("h2", "Ce qui ne dépend pas de vous"),
-            ("p", "Les conditions de traversée et le trafic restent variables. Un délai précis est toujours confirmé avant le départ, avec les éléments connus à ce moment-là."),
-        ],
-    },
-    {
         "slug": "transport-temperature-dirigee",
         "title": "Transport sous température dirigée : les bases",
         "description": "Ce qu'il faut savoir pour expédier des produits frais ou sensibles par la route entre le Maroc et l'Europe.",
@@ -158,7 +144,8 @@ ARTICLES = [
            "Le circuit douanier : un dossier complet passe plus vite qu'un dossier qui demande une vérification physique.",
            "Les places sur le ferry : une traversée manquée ajoute souvent plusieurs heures d'attente.",
            "La congestion : des périodes d'encombrement ont été signalées au port en 2025.",
-           'La météo sur le détroit, qui peut retarder ou annuler des traversées.']),
+           'La météo sur le détroit, qui peut retarder ou annuler des traversées.',
+           'Le repos réglementaire du chauffeur, qui peut imposer une pause avant la suite du trajet.']),
          ('h2', "Temps d'attente : ce qu'il faut savoir"),
          ('p',
           "Il n'existe pas de temps d'attente moyen officiel pour le port. Il dépend du jour, de l'horaire, du circuit douanier et de la traversée. Nous ne publions donc pas de chiffre général : le "

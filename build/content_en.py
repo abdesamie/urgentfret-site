@@ -105,20 +105,6 @@ ARTICLES = [
         ],
     },
     {
-        "slug": "frontiere-et-delais-tanger-med",
-        "title": "What lengthens lead times at Tanger Med",
-        "description": "The main causes of delay for a truck passing through Tanger Med, and how to plan around them.",
-        "body": [
-            ("p", "Tanger Med is the unavoidable crossing point for most road shipments between Morocco and Europe. It is an efficient port, but it has steps whose duration varies. Knowing them helps plan a realistic delivery."),
-            ("h2", "The most common causes of delay"),
-            ("ul", ["A sea crossing that is full or delayed, forcing a wait for the next departure.", "An incomplete or inconsistent document file.", "Goods that require an additional inspection.", "A driver who must take the mandatory rest before the next leg."]),
-            ("h2", "How to plan ahead"),
-            ("p", "Submit your request with complete documents from the start. Give the consignee's exact address and receiving hours. For a fixed-date delivery, plan a margin rather than a tight deadline."),
-            ("h2", "What is outside your control"),
-            ("p", "Crossing conditions and traffic remain variable. A specific timeframe is always confirmed before departure, based on what is known at that time."),
-        ],
-    },
-    {
         "slug": "transport-temperature-dirigee",
         "title": "Temperature-controlled transport: the basics",
         "description": "What you need to know to ship fresh or sensitive products by road between Morocco and Europe.",
@@ -157,7 +143,8 @@ ARTICLES = [
            'The customs channel: a complete file clears faster than one that needs a physical inspection.',
            'Ferry places: a missed crossing often adds several hours of waiting.',
            'Congestion: periods of congestion at the port were reported in 2025.',
-           'Weather on the strait, which can delay or cancel crossings.']),
+           'Weather on the strait, which can delay or cancel crossings.',
+           "The driver's statutory rest, which may require a break before the journey continues."]),
          ('h2', 'Waiting times: what to know'),
          ('p',
           'There is no official average waiting time for the port. It depends on the day, the time, the customs channel and the crossing. We do not publish a general figure: the carrier gives you a precise '

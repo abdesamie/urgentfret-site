@@ -105,20 +105,6 @@ ARTICLES = [
         ],
     },
     {
-        "slug": "frontiere-et-delais-tanger-med",
-        "title": "Lo que alarga los plazos en Tanger Med",
-        "description": "Las principales causas de retraso de un camión que pasa por Tanger Med y cómo planificarlas.",
-        "body": [
-            ("p", "Tanger Med es el paso obligado de la mayoría de los envíos por carretera entre Marruecos y Europa. Es un puerto eficaz, pero tiene etapas cuya duración varía. Conocerlas ayuda a planificar una entrega realista."),
-            ("h2", "Las causas de retraso más frecuentes"),
-            ("ul", ["Una travesía marítima llena o retrasada, que obliga a esperar la siguiente salida.", "Un expediente documental incompleto o con incoherencias.", "Mercancía que requiere una inspección adicional.", "Un conductor que debe tomar el descanso obligatorio antes del siguiente tramo."]),
-            ("h2", "Cómo anticiparse"),
-            ("p", "Presente su solicitud con los documentos completos desde el principio. Indique la dirección exacta del destinatario y sus horarios de recepción. Para una entrega en fecha fija, prevea un margen en lugar de un plazo ajustado."),
-            ("h2", "Lo que no depende de usted"),
-            ("p", "Las condiciones de la travesía y el tráfico siguen siendo variables. Un plazo preciso se confirma siempre antes de la salida, con los datos conocidos en ese momento."),
-        ],
-    },
-    {
         "slug": "transport-temperature-dirigee",
         "title": "Transporte con temperatura controlada: lo básico",
         "description": "Lo que hay que saber para enviar productos frescos o sensibles por carretera entre Marruecos y Europa.",
@@ -158,7 +144,8 @@ ARTICLES = [
            'El circuito aduanero: un expediente completo se despacha más rápido que uno que requiere inspección física.',
            'Plazas en el ferri: una travesía perdida suele añadir varias horas de espera.',
            'Congestión: en 2025 se registraron periodos de congestión en el puerto.',
-           'El tiempo en el estrecho, que puede retrasar o cancelar travesías.']),
+           'El tiempo en el estrecho, que puede retrasar o cancelar travesías.',
+           'El descanso reglamentario del conductor, que puede obligar a una pausa antes de continuar el viaje.']),
          ('h2', 'Tiempos de espera: lo que conviene saber'),
          ('p',
           'No existe un tiempo de espera medio oficial para el puerto. Depende del día, de la hora, del circuito aduanero y de la travesía. Por eso no publicamos una cifra general: el transportista le da '

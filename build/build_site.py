@@ -18,13 +18,20 @@ CITIES = {
 }
 CONTENT = {"fr": content_fr, "en": content_en, "es": content_es}
 
-UPDATED = "2026-12-17"
+UPDATED = "2026-12-21"
 NOINDEX = False
 REVIEWED = False
 BYLINE = {
-    "fr": ("Équipe Logiterranea, Tanger", "Mis à jour le 17 décembre 2026"),
-    "en": ("Logiterranea team, Tangier", "Updated December 17, 2026"),
-    "es": ("Equipo Logiterranea, Tánger", "Actualizado el 17 de diciembre de 2026"),
+    "fr": ("Équipe Logiterranea, Tanger", "Mis à jour le 21 décembre 2026"),
+    "en": ("Logiterranea team, Tangier", "Updated December 21, 2026"),
+    "es": ("Equipo Logiterranea, Tánger", "Actualizado el 21 de diciembre de 2026"),
+}
+
+# Anciennes adresses fusionnées dans un guide plus complet.
+# GitHub Pages ne permet pas de redirection HTTP : on publie une page de renvoi
+# avec canonique + meta refresh, ce que Google traite comme une redirection.
+REDIRECTS = {
+    "frontiere-et-delais-tanger-med": "tanger-med-operations-et-flux",
 }
 
 ROUTES = [
@@ -157,6 +164,14 @@ def footer(lang, root="../../"):
 """
 
 
+def featured_articles(lang):
+    """Guides liés à chaque trajet : le guide Tanger Med d'abord, puis les plus généraux."""
+    articles = CONTENT[lang].ARTICLES
+    port = [a for a in articles if a["slug"].startswith("tanger-med")]
+    others = [a for a in articles if not a["slug"].startswith("tanger-med")]
+    return (port[:1] + others[:2]) or articles[:3]
+
+
 def route_page(lang, route):
     t = T[lang]
     c = CONTENT[lang].ROUTES[route["slug"]]
@@ -191,7 +206,7 @@ def route_page(lang, route):
     )
     guides = "\n".join(
         f'      <a class="card" href="{depth}{lang}/guides/{a["slug"]}/">{html.escape(a["title"])}</a>'
-        for a in CONTENT[lang].ARTICLES[:3]
+        for a in featured_articles(lang)
     )
     docs = "\n".join(f"      <li>{d}</li>" for d in t["docs"])
     inc = "\n".join(f"      <li>{x.format(to=to)}</li>" for x in t["a"])
@@ -353,6 +368,14 @@ def article_page(lang, article):
   </script>"""
     author, updated = BYLINE[lang]
     review_note = "" if REVIEWED else "<!-- Contenu non relu par un professionnel : à vérifier avant publication -->\n"
+    related = "\n".join(
+        f'      <a class="card" href="../{a["slug"]}/">{html.escape(a["title"])}</a>'
+        for a in CONTENT[lang].ARTICLES if a["slug"] != article["slug"]
+    )
+    route_links = "\n".join(
+        f'      <a class="card" href="../../{r["slug"]}/">{T[lang]["prefix"]}{r["to"][lang]}</a>'
+        for r in ROUTES
+    )
     return head(lang, title, desc, path, ld, og_type="article") + header(lang, "../../../", "../../", "../", path) + f"""
 {review_note}<main>
 <section class="hero">
@@ -368,10 +391,51 @@ def article_page(lang, article):
     <p style="margin-top:28px"><a class="btn" href="../../{T[lang]['anchor']}">{L["cta_generic"]}</a></p>
   </div>
 </section>
+
+<section class="alt">
+  <div class="container">
+    <h2>{L["other"]}</h2>
+    <div class="grid routes">
+{route_links}
+    </div>
+    <h2>{L["guides"]}</h2>
+    <div class="grid routes">
+{related}
+    </div>
+  </div>
+</section>
 </main>
 
 {footer(lang, "../../../")}
 <script src="../../../assets/main.js"></script>
+</body>
+</html>
+"""
+
+
+def redirect_page(lang, old_slug, new_slug):
+    t = T[lang]
+    L = t["labels"]
+    target = f"../{new_slug}/"
+    url = f"{DOMAIN}/{lang}/guides/{new_slug}/"
+    text = {
+        "fr": "Ce guide a été fusionné avec un guide plus complet.",
+        "en": "This guide has been merged into a more complete one.",
+        "es": "Esta guía se ha fusionado con una guía más completa.",
+    }[lang]
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{html.escape(text)} | Logiterranea</title>
+  <link rel="canonical" href="{url}">
+  <meta http-equiv="refresh" content="0; url={url}">
+  <script>window.location.replace("{url}");</script>
+  <link rel="icon" type="image/svg+xml" href="../../../assets/icon.svg?v=6">
+</head>
+<body>
+  <p>{html.escape(text)} <a href="{target}">{html.escape(L["guides"])}</a></p>
 </body>
 </html>
 """
@@ -433,6 +497,9 @@ def build():
         for article in CONTENT[lang].ARTICLES:
             write(os.path.join(SITE, lang, "guides", article["slug"], "index.html"), article_page(lang, article))
             count += 1
+        for old_slug, new_slug in REDIRECTS.items():
+            write(os.path.join(SITE, lang, "guides", old_slug, "index.html"), redirect_page(lang, old_slug, new_slug))
+            count += 1
     print("pages generated:", count)
     if not REVIEWED:
         print("warning: articles not reviewed by a professional:", sum(len(CONTENT[l].ARTICLES) for l in LANGS))
@@ -451,7 +518,7 @@ def sitemap():
         alts = "\n".join(
             f'    <xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}/{l}/{p.split("/", 1)[1]}"/>' for l in LANGS
         )
-        entries.append(f"  <url>\n    <loc>{loc}</loc>\n{alts}\n  </url>")
+        entries.append(f"  <url>\n    <loc>{loc}</loc>\n    <lastmod>{UPDATED}</lastmod>\n{alts}\n  </url>")
     xml = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
