@@ -1,6 +1,7 @@
 ROUTES = {
     "maroc-algesiras": {
-        "intro": "Morocco is the starting point for shipments to southern Spain, with Tangier Med as the main exit. The route usually goes through the port of Tanger Med, which has regular ferry links to Algeciras. For an urgent request, the availability of a place on the crossing is often the first factor that determines the timeframe.",
+        "intro": "The route works in both directions: from Morocco to southern Spain, with Tangier Med as the main exit, and from Spain to Morocco via Algeciras and Tangier Med. For an urgent request, the availability of a place on the crossing is often the first factor in lead time.",
+        "reverse": "From Europe to Morocco, the truck leaves Algeciras or southern Spain, crosses to Tangier Med and then delivers in Morocco. Collection in Spain is available for goods destined for the Moroccan market, with import formalities handled by the carrier or its licensed partners.",
         "ports": "Tanger Med is Morocco's main container and trailer port. Trucks board ferries to Spain. A missed departure can add several hours of waiting, so it is worth confirming the crossing time before loading.",
         "goods": "This route is widely used for textiles, automotive parts, food products and fresh produce destined for the Spanish market.",
         "prep": "Prepare the commercial invoice, the packing list and the goods references. Give the exact name and address of the consignee in Spain, with a contact phone number for the person receiving the goods.",
@@ -12,7 +13,8 @@ ROUTES = {
         ],
     },
     "maroc-madrid": {
-        "intro": "From Morocco, the shipment crosses the strait into Spain and then follows the motorway network inland. It is a long journey for road transport, so the schedule must allow for driving time and the mandatory rest periods of drivers.",
+        "intro": "The route works in both directions, between Morocco and Madrid. From Morocco, the shipment crosses the strait into Spain and then follows the motorway network inland. It is a long journey for road transport, so the schedule must allow for driving time and the mandatory rest periods of drivers.",
+        "reverse": "From Spain to Morocco, collection takes place in Madrid or central Spain, then the shipment reaches Tangier Med before delivery in Morocco. The lead time depends on the crossing and on the distance to the delivery point.",
         "ports": "The crossing usually runs from Tanger Med to Spain. The distance from the arrival port to Madrid adds to the total time, and a delayed crossing shifts the delivery directly.",
         "goods": "For Madrid, shipments often serve distribution in central Spain: textiles, equipment, everyday consumer goods and industrial parts.",
         "prep": "Provide the full delivery address with postcode, along with site constraints such as a receiving time slot, a loading dock, or the need for a tail lift or forklift.",
@@ -24,7 +26,8 @@ ROUTES = {
         ],
     },
     "maroc-france": {
-        "intro": "For France, the route from Morocco goes through Spain and then across the Franco-Spanish border, or uses a sea link, depending on the destination. The choice of route depends on the delivery location and the timeframe required.",
+        "intro": "The route works in both directions, between Morocco and France. In either direction, the truck goes through Spain and then across the Franco-Spanish border, or uses a sea link, depending on the destination. The choice of route depends on the collection or delivery location and on the timeframe required.",
+        "reverse": "From France to Morocco, collection is possible throughout France, then the shipment reaches Tangier Med through Spain or by a sea link, before delivery in Morocco. Groupage is available for small volumes.",
         "ports": "The truck usually boards at Tanger Med. Routes are chosen according to the final destination: the north, east and south of France are not reached by the same route.",
         "goods": "Spare parts, textiles, food products and industrial goods are common on this corridor, serving French industrial and logistics regions.",
         "prep": "Prepare the transport documents and the customs elements. For goods of Moroccan origin, a proof of origin may allow preferential treatment on entry into the European Union, depending on the product.",
@@ -36,7 +39,8 @@ ROUTES = {
         ],
     },
     "maroc-belgique": {
-        "intro": "Belgium is a frequent destination for distribution and import-export flows. The route from Morocco crosses Spain and France before reaching northern Europe. Lead times are longer than for Spain and should be planned in advance.",
+        "intro": "The route works in both directions, between Morocco and Belgium. Belgium is a frequent destination for distribution and import-export flows. The truck crosses Spain and France before reaching northern Europe, or makes the journey in the opposite direction. Lead times are longer than for Spain and should be planned in advance.",
+        "reverse": "From Belgium to Morocco, collection takes place in Belgium or in northern Europe, then the truck crosses France and Spain before boarding at Tangier Med for Morocco. Lead times are of the same order as in the other direction, including drivers' rest periods.",
         "ports": "The route usually runs through Tanger Med, then through Spain and France. Drivers' rest periods and possible border waiting times must be built into the schedule from the start.",
         "goods": "Consumer products, textiles, spare parts and goods destined for logistics platforms in northern Europe are the most common flows.",
         "prep": "Check the exact consignee reference and the receiving hours of the delivery site. A delay at the dock can push back the rest of the truck's schedule.",
@@ -48,7 +52,8 @@ ROUTES = {
         ],
     },
     "maroc-allemagne": {
-        "intro": "Germany is a long-distance destination from Morocco. Shipments cross Spain and France, or combine road and sea depending on the route. For an urgent request, feasibility depends on the deadline and on vehicle availability.",
+        "intro": "The route works in both directions, between Morocco and Germany. Germany is a long-distance destination: shipments cross Spain and France, or combine road and sea depending on the route. For an urgent request, feasibility depends on the deadline and on vehicle availability.",
+        "reverse": "From Germany to Morocco, collection takes place in Germany, then the shipment reaches Morocco by road and the crossing from Tangier Med, or by a combination of road and sea depending on the deadline and volume.",
         "ports": "Tangier Med is the usual exit, whatever the loading point in Morocco. The choice between a full road journey and a combined road-sea route is made case by case, based on deadline and volume.",
         "goods": "Automotive and industrial parts, textiles and manufacturing goods are very present on the lines to Germany.",
         "prep": "For industrial goods, prepare the technical sheets and serial numbers. Also check the loading and unloading conditions at the customer's site.",

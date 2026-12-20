@@ -1,6 +1,7 @@
 ROUTES = {
     "maroc-algesiras": {
-        "intro": "Le Maroc est le point de départ des expéditions vers le sud de l'Espagne, avec Tanger Med comme sortie principale. Le trajet passe généralement par le port de Tanger Med, relié à Algésiras par des liaisons maritimes régulières. Pour une demande urgente, la disponibilité d'une place sur la traversée est souvent le premier facteur de délai.",
+        "intro": "Le trajet fonctionne dans les deux sens : du Maroc vers le sud de l'Espagne, avec Tanger Med comme sortie principale, et de l'Espagne vers le Maroc par Algésiras et Tanger Med. Pour une demande urgente, la disponibilité d'une place sur la traversée est souvent le premier facteur de délai.",
+        "reverse": "Dans le sens Europe → Maroc, le camion part d'Algésiras ou du sud de l'Espagne, traverse vers Tanger Med, puis livre au Maroc. L'enlèvement en Espagne est possible pour les marchandises destinées au marché marocain, avec les formalités d'importation traitées par le transporteur ou ses partenaires agréés.",
         "ports": "Tanger Med est le principal port à conteneurs et à remorques du Maroc. Les camions embarquent sur des ferries vers l'Espagne. Un départ manqué peut ajouter plusieurs heures d'attente, d'où l'intérêt de confirmer l'horaire de traversée avant le chargement.",
         "goods": "Ce trajet est très utilisé pour le textile, les pièces automobiles, les produits agroalimentaires et les produits frais destinés au marché espagnol.",
         "prep": "Préparez la facture commerciale, la liste de colisage et les références des marchandises. Indiquez le nom exact et l'adresse du destinataire en Espagne, avec le numéro de téléphone du réceptionnaire.",
@@ -12,7 +13,8 @@ ROUTES = {
         ],
     },
     "maroc-madrid": {
-        "intro": "Depuis le Maroc, l'expédition traverse le détroit vers l'Espagne, puis remonte par le réseau autoroutier. C'est un trajet long pour le transport routier : le planning doit prévoir les temps de conduite et les repos obligatoires des chauffeurs.",
+        "intro": "Le trajet fonctionne dans les deux sens, entre le Maroc et Madrid. Depuis le Maroc, l'expédition traverse le détroit vers l'Espagne, puis remonte par le réseau autoroutier. C'est un trajet long pour le transport routier : le planning doit prévoir les temps de conduite et les repos obligatoires des chauffeurs.",
+        "reverse": "Dans le sens Espagne → Maroc, l'enlèvement se fait à Madrid ou dans le centre de l'Espagne, puis l'expédition rejoint Tanger Med avant la livraison au Maroc. Le délai dépend de la traversée et de la distance jusqu'au lieu de livraison.",
         "ports": "La traversée se fait généralement depuis Tanger Med vers l'Espagne. La distance entre le port d'arrivée et Madrid s'ajoute au temps total. Une traversée retardée décale directement la livraison.",
         "goods": "Pour Madrid, les expéditions concernent souvent la distribution dans le centre du pays : textile, équipements, produits de consommation courante et pièces industrielles.",
         "prep": "Indiquez l'adresse de livraison complète avec le code postal, et les contraintes du site : créneau de réception, quai, présence d'un hayon ou d'un chariot élévateur.",
@@ -24,7 +26,8 @@ ROUTES = {
         ],
     },
     "maroc-france": {
-        "intro": "Vers la France, le trajet depuis le Maroc passe par l'Espagne, puis par la frontière franco-espagnole ou par une liaison maritime, selon la destination. Le choix de l'itinéraire dépend du lieu de livraison et du délai demandé.",
+        "intro": "Le trajet fonctionne dans les deux sens, entre le Maroc et la France. Dans un sens comme dans l'autre, le camion passe par l'Espagne, puis par la frontière franco-espagnole ou par une liaison maritime, selon la destination. Le choix de l'itinéraire dépend du lieu d'enlèvement ou de livraison et du délai demandé.",
+        "reverse": "Dans le sens France → Maroc, l'enlèvement est possible dans toute la France, puis l'expédition rejoint Tanger Med par l'Espagne ou par une liaison maritime, avant la livraison au Maroc. Le groupage est possible pour les petits volumes.",
         "ports": "Le camion embarque généralement à Tanger Med. Les itinéraires se choisissent selon la destination finale : le nord, l'est et le sud de la France ne sont pas accessibles par le même trajet.",
         "goods": "Pièces détachées, textile, produits agroalimentaires et marchandises industrielles sont fréquents sur cet axe, vers les régions industrielles et logistiques françaises.",
         "prep": "Préparez les documents de transport et les éléments douaniers. Pour les marchandises d'origine marocaine, une preuve d'origine peut permettre de bénéficier d'un traitement préférentiel à l'entrée dans l'Union européenne, selon le produit.",
@@ -36,7 +39,8 @@ ROUTES = {
         ],
     },
     "maroc-belgique": {
-        "intro": "La Belgique est une destination fréquente pour les flux de distribution et d'import-export. Le trajet depuis le Maroc traverse l'Espagne et la France avant d'atteindre le nord de l'Europe. Les délais sont plus longs que pour l'Espagne et doivent être anticipés.",
+        "intro": "Le trajet fonctionne dans les deux sens, entre le Maroc et la Belgique. La Belgique est une destination fréquente pour les flux de distribution et d'import-export. Le camion traverse l'Espagne et la France avant d'atteindre le nord de l'Europe, ou effectue le trajet inverse. Les délais sont plus longs que pour l'Espagne et doivent être anticipés.",
+        "reverse": "Dans le sens Belgique → Maroc, l'enlèvement se fait en Belgique ou dans le nord de l'Europe, puis le camion traverse la France et l'Espagne avant d'embarquer à Tanger Med vers le Maroc. Les délais sont du même ordre que dans l'autre sens, temps de repos des chauffeurs compris.",
         "ports": "Le trajet passe généralement par Tanger Med, puis par l'Espagne et la France. Les temps de repos des chauffeurs et les éventuelles attentes aux frontières doivent être intégrés au planning dès le départ.",
         "goods": "Les produits de consommation, le textile, les pièces détachées et les marchandises destinées aux plateformes logistiques du nord de l'Europe sont les flux les plus courants.",
         "prep": "Vérifiez la référence exacte du destinataire et les horaires de réception du site de livraison. Un retard à quai peut décaler la suite de la tournée du camion.",
@@ -48,7 +52,8 @@ ROUTES = {
         ],
     },
     "maroc-allemagne": {
-        "intro": "L'Allemagne est une destination de long trajet depuis le Maroc. Les expéditions traversent l'Espagne et la France, ou combinent route et mer selon l'itinéraire. Pour une urgence, la faisabilité dépend du délai demandé et de la disponibilité du véhicule.",
+        "intro": "Le trajet fonctionne dans les deux sens, entre le Maroc et l'Allemagne. L'Allemagne est une destination de long trajet : les expéditions traversent l'Espagne et la France, ou combinent route et mer selon l'itinéraire. Pour une urgence, la faisabilité dépend du délai demandé et de la disponibilité du véhicule.",
+        "reverse": "Dans le sens Allemagne → Maroc, l'enlèvement se fait en Allemagne, puis l'expédition rejoint le Maroc par la route et la traversée depuis Tanger Med, ou par une combinaison route-mer selon le délai et le volume.",
         "ports": "Tanger Med est la sortie habituelle, quel que soit le point de chargement au Maroc. Le choix entre transport routier complet et combinaison route-mer se fait au cas par cas, selon le délai et le volume.",
         "goods": "Les pièces automobiles et industrielles, le textile et les produits de l'industrie sont très présents sur les lignes vers l'Allemagne.",
         "prep": "Pour les marchandises industrielles, préparez les fiches techniques et les numéros de série. Vérifiez également les conditions de chargement et de déchargement chez le client.",

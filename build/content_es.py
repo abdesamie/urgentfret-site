@@ -1,6 +1,7 @@
 ROUTES = {
     "maroc-algesiras": {
-        "intro": "Marruecos es el punto de partida de los envíos al sur de España, con Tanger Med como salida principal. La ruta suele pasar por el puerto de Tanger Med, que tiene conexiones regulares en ferry con Algeciras. En una solicitud urgente, la disponibilidad de plaza en la travesía suele ser el primer factor que determina el plazo.",
+        "intro": "La ruta funciona en ambos sentidos: de Marruecos al sur de España, con Tanger Med como salida principal, y de España a Marruecos por Algeciras y Tanger Med. En una solicitud urgente, la disponibilidad de una plaza en la travesía suele ser el primer factor de plazo.",
+        "reverse": "En el sentido Europa → Marruecos, el camión sale de Algeciras o del sur de España, cruza hacia Tanger Med y después entrega en Marruecos. La recogida en España es posible para mercancía destinada al mercado marroquí, con las formalidades de importación gestionadas por el transportista o sus agentes asociados.",
         "ports": "Tanger Med es el principal puerto de contenedores y remolques de Marruecos. Los camiones embarcan en ferris hacia España. Una salida perdida puede suponer varias horas de espera, por lo que conviene confirmar el horario de la travesía antes de la carga.",
         "goods": "Esta ruta se utiliza mucho para textil, piezas de automoción, productos agroalimentarios y productos frescos destinados al mercado español.",
         "prep": "Prepare la factura comercial, la lista de empaque y las referencias de la mercancía. Indique el nombre exacto y la dirección del destinatario en España, con un teléfono de contacto de quien recibe.",
@@ -12,7 +13,8 @@ ROUTES = {
         ],
     },
     "maroc-madrid": {
-        "intro": "Desde Marruecos, el envío cruza el estrecho hacia España y después sigue la red de autopistas hacia el interior. Es un trayecto largo para el transporte por carretera, así que la planificación debe prever el tiempo de conducción y los descansos obligatorios de los conductores.",
+        "intro": "La ruta funciona en ambos sentidos, entre Marruecos y Madrid. Desde Marruecos, el envío cruza el estrecho hacia España y después sigue la red de autopistas hacia el interior. Es un trayecto largo para el transporte por carretera, así que la planificación debe prever el tiempo de conducción y los descansos obligatorios de los conductores.",
+        "reverse": "En el sentido España → Marruecos, la recogida se realiza en Madrid o en el centro de España y el envío llega a Tanger Med antes de la entrega en Marruecos. El plazo depende de la travesía y de la distancia hasta el lugar de entrega.",
         "ports": "La travesía suele hacerse desde Tanger Med hacia España. La distancia entre el puerto de llegada y Madrid se suma al tiempo total, y una travesía retrasada desplaza directamente la entrega.",
         "goods": "Para Madrid, los envíos suelen servir a la distribución en el centro del país: textil, equipamiento, productos de consumo habitual y piezas industriales.",
         "prep": "Indique la dirección completa de entrega con código postal, y las restricciones del lugar: franja horaria de recepción, muelle de carga, o necesidad de portón trasero o carretilla elevadora.",
@@ -24,7 +26,8 @@ ROUTES = {
         ],
     },
     "maroc-france": {
-        "intro": "Hacia Francia, la ruta desde Marruecos pasa por España y después por la frontera franco-española, o utiliza una conexión marítima, según el destino. La elección del itinerario depende del lugar de entrega y del plazo solicitado.",
+        "intro": "La ruta funciona en ambos sentidos, entre Marruecos y Francia. En ambos sentidos, el camión pasa por España y después por la frontera franco-española, o utiliza una conexión marítima, según el destino. La elección del itinerario depende del lugar de recogida o de entrega y del plazo solicitado.",
+        "reverse": "En el sentido Francia → Marruecos, la recogida es posible en toda Francia y el envío llega a Tanger Med por España o por una conexión marítima, antes de la entrega en Marruecos. El agrupaje es posible para pequeños volúmenes.",
         "ports": "El camión suele embarcar en Tanger Med. Los itinerarios se eligen según el destino final: el norte, el este y el sur de Francia no se alcanzan por el mismo recorrido.",
         "goods": "Piezas de recambio, textil, productos agroalimentarios y mercancía industrial son habituales en este corredor, hacia regiones industriales y logísticas francesas.",
         "prep": "Prepare los documentos de transporte y los elementos aduaneros. Para mercancía de origen marroquí, una prueba de origen puede permitir un trato preferencial a la entrada en la Unión Europea, según el producto.",
@@ -36,7 +39,8 @@ ROUTES = {
         ],
     },
     "maroc-belgique": {
-        "intro": "Bélgica es un destino frecuente para flujos de distribución e importación-exportación. La ruta desde Marruecos atraviesa España y Francia antes de llegar al norte de Europa. Los plazos son más largos que hacia España y deben planificarse con antelación.",
+        "intro": "La ruta funciona en ambos sentidos, entre Marruecos y Bélgica. Bélgica es un destino frecuente para flujos de distribución e importación-exportación. El camión atraviesa España y Francia antes de llegar al norte de Europa, o realiza el trayecto inverso. Los plazos son más largos que hacia España y deben planificarse.",
+        "reverse": "En el sentido Bélgica → Marruecos, la recogida se realiza en Bélgica o en el norte de Europa y el camión atraviesa Francia y España antes de embarcar en Tanger Med hacia Marruecos. Los plazos son del mismo orden que en el otro sentido, con los descansos de los conductores incluidos.",
         "ports": "La ruta suele pasar por Tanger Med, y después por España y Francia. Los descansos de los conductores y las posibles esperas en frontera deben incluirse en la planificación desde el principio.",
         "goods": "Los productos de consumo, el textil, las piezas de recambio y la mercancía destinada a plataformas logísticas del norte de Europa son los flujos más habituales.",
         "prep": "Compruebe la referencia exacta del destinatario y el horario de recepción del lugar de entrega. Un retraso en el muelle puede desplazar el resto de la ruta del camión.",
@@ -48,7 +52,8 @@ ROUTES = {
         ],
     },
     "maroc-allemagne": {
-        "intro": "Alemania es un destino de larga distancia desde Marruecos. Los envíos atraviesan España y Francia, o combinan carretera y mar según el itinerario. En una urgencia, la viabilidad depende del plazo solicitado y de la disponibilidad de vehículo.",
+        "intro": "La ruta funciona en ambos sentidos, entre Marruecos y Alemania. Alemania es un destino de larga distancia: los envíos atraviesan España y Francia, o combinan carretera y mar según el itinerario. En una urgencia, la viabilidad depende del plazo solicitado y de la disponibilidad de vehículo.",
+        "reverse": "En el sentido Alemania → Marruecos, la recogida se realiza en Alemania y el envío llega a Marruecos por carretera y la travesía desde Tanger Med, o mediante una combinación de carretera y mar según el plazo y el volumen.",
         "ports": "Tanger Med es la salida habitual, sea cual sea el punto de carga en Marruecos. La elección entre transporte completo por carretera o combinación carretera-mar se decide caso por caso, según el plazo y el volumen.",
         "goods": "Las piezas de automoción e industriales, el textil y los productos de la industria están muy presentes en las líneas hacia Alemania.",
         "prep": "Para mercancía industrial, prepare las fichas técnicas y los números de serie. Compruebe también las condiciones de carga y descarga en las instalaciones del cliente.",
