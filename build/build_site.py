@@ -104,6 +104,179 @@ T = {
 }
 
 
+CONTACT = {
+    "fr": {
+        "label": "Contact",
+        "title": "Contact | Logiterranea",
+        "desc": "Contactez Logiterranea : demande de transport, rejoindre notre réseau de transporteurs, partenariat ou question. WhatsApp, e-mail et formulaire.",
+        "h1": "Contactez Logiterranea",
+        "lead": "Une question, une proposition de partenariat ou une demande de transporteur ? Écrivez-nous par le formulaire, par WhatsApp ou par e-mail. Pour un besoin urgent, WhatsApp est le plus rapide.",
+        "channels": "Nos coordonnées",
+        "wa": "WhatsApp",
+        "phone": "Téléphone",
+        "email": "E-mail",
+        "base": "Basé à Tanger, Maroc. Nous intervenons dans les deux sens entre le Maroc et l'Europe.",
+        "form_h": "Formulaire de contact",
+        "form_sub": "Pour une demande de transport avec adresses de chargement et de livraison, utilisez plutôt le <a href=\"../#devis\">formulaire de la page d'accueil</a> : il pré-vérifie les adresses.",
+        "name": "Nom et société",
+        "reason": "Motif de votre message",
+        "reasons": ["Question générale", "Demande de transport", "Rejoindre le réseau comme transporteur", "Partenariat"],
+        "message": "Votre message",
+        "message_ph": "Pour un transporteur : zone couverte, type de véhicule, autorisations et assurance.",
+        "submit": "Envoyer le message",
+        "hp": "Ne pas remplir",
+        "error": "Une erreur est survenue. Merci d'utiliser WhatsApp ou le téléphone.",
+        "success": "Merci. Votre message a bien été reçu, nous vous répondons dès que possible.",
+        "note": "Vos données servent uniquement à répondre à votre message. Voir la <a href=\"../confidentialite/\">politique de confidentialité</a>.",
+        "subject": "Nouveau message via la page contact (FR)",
+        "guides": "../guides/",
+        "home": "../",
+        "root": "../../",
+    },
+    "en": {
+        "label": "Contact",
+        "title": "Contact | Logiterranea",
+        "desc": "Contact Logiterranea: transport request, joining our carrier network, partnership or question. WhatsApp, email and online form.",
+        "h1": "Contact Logiterranea",
+        "lead": "A question, a partnership proposal or a carrier request? Write to us through the form, on WhatsApp or by email. For an urgent need, WhatsApp is the fastest option.",
+        "channels": "Our contact details",
+        "wa": "WhatsApp",
+        "phone": "Phone",
+        "email": "Email",
+        "base": "Based in Tangier, Morocco. We operate in both directions between Morocco and Europe.",
+        "form_h": "Contact form",
+        "form_sub": "For a transport request with loading and delivery addresses, please use the <a href=\"../#request\">form on the home page</a> instead: it checks the addresses first.",
+        "name": "Name and company",
+        "reason": "Reason for your message",
+        "reasons": ["General question", "Transport request", "Joining the network as a carrier", "Partnership"],
+        "message": "Your message",
+        "message_ph": "For a carrier: area covered, vehicle type, licences and insurance.",
+        "submit": "Send message",
+        "hp": "Leave this field empty",
+        "error": "An error occurred. Please use WhatsApp or the phone.",
+        "success": "Thank you. Your message has been received, we will reply as soon as possible.",
+        "note": "Your data is only used to answer your message. See our <a href=\"../privacy/\">privacy policy</a>.",
+        "subject": "New message via the contact page (EN)",
+        "guides": "../guides/",
+        "home": "../",
+        "root": "../../",
+    },
+    "es": {
+        "label": "Contacto",
+        "title": "Contacto | Logiterranea",
+        "desc": "Contacte con Logiterranea: solicitud de transporte, unirse a nuestra red de transportistas, colaboración o consulta. WhatsApp, correo y formulario.",
+        "h1": "Contacte con Logiterranea",
+        "lead": "¿Una consulta, una propuesta de colaboración o una solicitud de transportista? Escríbanos por el formulario, por WhatsApp o por correo. Para una necesidad urgente, WhatsApp es lo más rápido.",
+        "channels": "Nuestros datos de contacto",
+        "wa": "WhatsApp",
+        "phone": "Teléfono",
+        "email": "Correo",
+        "base": "Con sede en Tánger, Marruecos. Operamos en ambos sentidos entre Marruecos y Europa.",
+        "form_h": "Formulario de contacto",
+        "form_sub": "Para una solicitud de transporte con direcciones de carga y entrega, utilice mejor el <a href=\"../#solicitud\">formulario de la página de inicio</a>: verifica primero las direcciones.",
+        "name": "Nombre y empresa",
+        "reason": "Motivo de su mensaje",
+        "reasons": ["Consulta general", "Solicitud de transporte", "Unirse a la red como transportista", "Colaboración"],
+        "message": "Su mensaje",
+        "message_ph": "Para un transportista: zona cubierta, tipo de vehículo, licencias y seguro.",
+        "submit": "Enviar mensaje",
+        "hp": "No rellenar este campo",
+        "error": "Se produjo un error. Utilice WhatsApp o el teléfono.",
+        "success": "Gracias. Su mensaje ha sido recibido, le responderemos lo antes posible.",
+        "note": "Sus datos solo sirven para responder a su mensaje. Consulte la <a href=\"../privacidad/\">política de privacidad</a>.",
+        "subject": "Nuevo mensaje desde la página de contacto (ES)",
+        "guides": "../guides/",
+        "home": "../",
+        "root": "../../",
+    },
+}
+
+
+def contact_page(lang):
+    c = CONTACT[lang]
+    path = "contact/"
+    reasons = "\n".join(f'            <option>{html.escape(r)}</option>' for r in c["reasons"])
+    return head(lang, c["title"], c["desc"], path) + header(lang, "../../", c["home"], c["guides"], path) + f"""
+<main>
+<section class="hero">
+  <div class="container">
+    <h1>{html.escape(c["h1"])}</h1>
+    <p class="lead">{html.escape(c["lead"])}</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>{html.escape(c["channels"])}</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>{html.escape(c["wa"])}</h3>
+        <p><a href="{WA}" target="_blank" rel="noopener">+33 751288677</a></p>
+      </div>
+      <div class="card">
+        <h3>{html.escape(c["phone"])}</h3>
+        <p><a href="tel:+33751288677">+33 751288677</a></p>
+      </div>
+      <div class="card">
+        <h3>{html.escape(c["email"])}</h3>
+        <p><a href="mailto:contact@logiterranea.com">contact@logiterranea.com</a></p>
+      </div>
+    </div>
+    <p class="form-note">{html.escape(c["base"])}</p>
+  </div>
+</section>
+
+<section id="formulaire" class="alt">
+  <div class="container">
+    <h2>{html.escape(c["form_h"])}</h2>
+    <p class="sub">{c["form_sub"]}</p>
+    <div class="form-box">
+      <form action="https://formspree.io/f/maejdykb" method="POST" data-urgent-form data-error-message="{html.escape(c["error"])}">
+        <p style="display:none" aria-hidden="true"><label>{html.escape(c["hp"])}<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="_subject" value="{html.escape(c["subject"])}">
+        <input type="hidden" name="source" value="contact-{lang}">
+        <div class="form-grid">
+          <div>
+            <label for="{lang}-c-name">{html.escape(c["name"])}</label>
+            <input id="{lang}-c-name" name="name" required>
+          </div>
+          <div>
+            <label for="{lang}-c-email">E-mail</label>
+            <input id="{lang}-c-email" name="email" type="email" required>
+          </div>
+          <div>
+            <label for="{lang}-c-phone">{html.escape(c["phone"])}</label>
+            <input id="{lang}-c-phone" name="phone" type="tel">
+          </div>
+          <div>
+            <label for="{lang}-c-reason">{html.escape(c["reason"])}</label>
+            <select id="{lang}-c-reason" name="reason">
+{reasons}
+            </select>
+          </div>
+          <div class="full">
+            <label for="{lang}-c-message">{html.escape(c["message"])}</label>
+            <textarea id="{lang}-c-message" name="message" required placeholder="{html.escape(c["message_ph"])}"></textarea>
+          </div>
+          <div class="full">
+            <button class="btn" type="submit">{html.escape(c["submit"])}</button>
+          </div>
+        </div>
+      </form>
+      <div class="success">{html.escape(c["success"])}</div>
+      <p class="form-note">{c["note"]}</p>
+    </div>
+  </div>
+</section>
+</main>
+
+{footer(lang, "../../")}
+<script src="../../assets/main.js"></script>
+</body>
+</html>
+"""
+
+
 def head(lang, title, desc, path, extra_ld="", og_type="website"):
     alts = "\n".join(
         f'  <link rel="alternate" hreflang="{l}" href="{DOMAIN}/{l}/{path}">' for l in LANGS
@@ -140,6 +313,7 @@ def header(lang, root, home, guides_link, path, alt_paths=None):
     <nav class="nav-links">
       <a href="{home}">{t["labels"]["back"]}</a>
       <a href="{guides_link}">{t["labels"]["guides"]}</a>
+      <a href="/{lang}/contact/">{CONTACT[lang]["label"]}</a>
     </nav>
     <div class="lang">
       <a href="{root}fr/{alt["fr"]}" lang="fr">FR</a>
@@ -162,7 +336,7 @@ def footer(lang, root="../../"):
       <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:contact@logiterranea.com">contact@logiterranea.com</a>
     </div>
     <div>
-      <a href="{root}{lang}/{L["slug_legal"]}/">{L["label_legal"]}</a> · <a href="{root}{lang}/{L["slug_privacy"]}/">{L["label_privacy"]}</a> · <a href="{root}{lang}/{L["slug_terms"]}/">{L["label_terms"]}</a>
+      <a href="/{lang}/contact/">{CONTACT[lang]["label"]}</a> · <a href="{root}{lang}/{L["slug_legal"]}/">{L["label_legal"]}</a> · <a href="{root}{lang}/{L["slug_privacy"]}/">{L["label_privacy"]}</a> · <a href="{root}{lang}/{L["slug_terms"]}/">{L["label_terms"]}</a>
     </div>
   </div>
 </footer>
@@ -503,6 +677,8 @@ def build():
             write(os.path.join(SITE, lang, route["slug"], "index.html"), route_page(lang, route))
             count += 1
         write(os.path.join(SITE, lang, "guides", "index.html"), guides_index(lang))
+        write(os.path.join(SITE, lang, "contact", "index.html"), contact_page(lang))
+        count += 1
         write(os.path.join(SITE, lang, LEGAL[lang]["slug_legal"], "index.html"), legal_page(lang, "legal"))
         write(os.path.join(SITE, lang, LEGAL[lang]["slug_privacy"], "index.html"), legal_page(lang, "privacy"))
         write(os.path.join(SITE, lang, LEGAL[lang]["slug_terms"], "index.html"), legal_page(lang, "terms"))
@@ -523,6 +699,7 @@ def sitemap():
     for lang in LANGS:
         urls.append(f"{lang}/")
         urls.append(f"{lang}/guides/")
+        urls.append(f"{lang}/contact/")
         urls += [f"{lang}/{r['slug']}/" for r in ROUTES]
         urls += [f"{lang}/guides/{a['slug']}/" for a in CONTENT[lang].ARTICLES]
     entries = []
