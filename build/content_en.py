@@ -7,9 +7,13 @@ ROUTES = {
         "prep": "Prepare the commercial invoice, the packing list and the goods references. Give the exact name and address of the consignee in Spain, with a contact phone number for the person receiving the goods.",
         "timing": "The timeframe depends on truck availability and the crossing schedule. A specific timeframe is given when we review your request.",
         "faq": [
-            ("Does the truck wait at Tanger Med?", "It depends on the crossing schedule and the formalities. The carrier confirms the expected schedule before departure."),
-            ("Do I need a customs broker?", "Customs formalities are handled by the carrier or its licensed partners."),
-            ("Can I ship only a few pallets?", "Yes, express groupage is designed for small volumes."),
+            ("How does road freight between Morocco and Spain work?", "A truck leaves Morocco, usually from Tanger Med, crosses the Strait by ferry, then drives to the consignee. You can book a full truck or a groupage for a few pallets. The carrier handles the border crossing and the formalities."),
+            ("How long does a truck take from Tangier to Spain?", "For southern Spain, carriers usually quote one to two days from Tangier, not counting the wait at the port or the formalities. The crossing itself takes about an hour and a half. The real delay depends mostly on the wait at the port, which can exceed two days in busy periods."),
+            ("Do I need to book a place on the ferry in advance?", "Yes. Since 9 December 2026, trucks bound for Tanger Med or Ceuta must book their crossing and access slot on the SUMC platform before reaching the port of Algeciras. The booking needs to be planned from the start of the request."),
+            ("Which documents are needed to cross the border?", "The CMR consignment note, the commercial invoice and the packing list are the three basic documents. Depending on the goods, you may also need a certificate of origin or a health certificate. The full list is in our guide on documents."),
+            ("Can Moroccan drivers still enter the Schengen area?", "Moroccan drivers are limited to 90 days in any 180-day period in the Schengen area. A large share of them reach that limit, which can reduce available capacity. Ask the carrier which driver will make your trip and from which date they are available."),
+            ("Can a truck be refused at the border?", "An incomplete file or documents that do not match can hold the truck at the border. Checks depend on the product and on inspection. A consistent file before departure reduces that risk."),
+            ("Can I send only a few pallets?", "Yes, groupage is designed for smaller volumes of goods."),
         ],
     },
     "maroc-madrid": {

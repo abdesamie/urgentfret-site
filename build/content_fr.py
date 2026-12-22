@@ -7,9 +7,13 @@ ROUTES = {
         "prep": "Préparez la facture commerciale, la liste de colisage et les références des marchandises. Indiquez le nom exact et l'adresse du destinataire en Espagne, avec le numéro de téléphone du réceptionnaire.",
         "timing": "Le délai dépend de la disponibilité d'un camion et de l'horaire de la traversée. Un délai précis vous est communiqué lors de l'étude de votre demande.",
         "faq": [
-            ("Le camion attend-il à Tanger Med ?", "Cela dépend de l'horaire de la traversée et des formalités. Le transporteur vous indique l'horaire prévu avant le départ."),
-            ("Faut-il un transitaire ?", "Les formalités douanières sont traitées par le transporteur ou par ses partenaires agréés."),
-            ("Puis-je envoyer seulement quelques palettes ?", "Oui, le groupage express est prévu pour les petits volumes."),
+            ("Comment fonctionne le fret routier entre le Maroc et l'Espagne ?", "Un camion part du Maroc, généralement de Tanger Med, traverse le détroit en ferry, puis roule jusqu'au destinataire. Vous pouvez réserver un camion complet ou un groupage pour quelques palettes. Le transporteur gère le passage à la frontière et les formalités."),
+            ("Combien de temps faut-il pour un camion de Tanger à l'Espagne ?", "Pour le sud de l'Espagne, les transporteurs annoncent en général un à deux jours depuis Tanger, sans compter l'attente au port ni les formalités. La traversée elle-même dure environ une heure et demie. Le délai réel dépend surtout de l'attente au port, qui peut dépasser deux jours en période chargée."),
+            ("Faut-il réserver une place sur le ferry à l'avance ?", "Oui. Depuis le 9 décembre 2026, les camions à destination de Tanger Med ou de Ceuta doivent réserver leur embarquement et leur créneau d'accès sur la plateforme SUMC, avant d'arriver au port d'Algésiras. Cette réservation doit être prévue dès le début de la demande."),
+            ("Quels documents faut-il pour passer la frontière ?", "La lettre de voiture CMR, la facture commerciale et la liste de colisage sont les trois documents de base. Selon la marchandise, il faut aussi un certificat d'origine ou un certificat sanitaire. Le détail figure dans notre guide sur les documents."),
+            ("Les chauffeurs marocains peuvent-ils toujours entrer dans l'espace Schengen ?", "Les chauffeurs marocains sont limités à 90 jours de séjour sur toute période de 180 jours. Une part importante d'entre eux atteint cette limite, ce qui peut réduire les places disponibles. Demandez au transporteur quel conducteur fera votre trajet et à partir de quelle date il est disponible."),
+            ("Le transport peut-il être refusé à la frontière ?", "Un dossier incomplet ou des documents qui ne concordent pas peuvent immobiliser le camion. Les contrôles dépendent du produit et de l'inspection. Un dossier cohérent avant le départ réduit ce risque."),
+            ("Puis-je envoyer seulement quelques palettes ?", "Oui, le groupage express est prévu pour les petits volumes de marchandises."),
         ],
     },
     "maroc-madrid": {

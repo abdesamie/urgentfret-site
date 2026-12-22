@@ -7,9 +7,13 @@ ROUTES = {
         "prep": "Prepare la factura comercial, la lista de empaque y las referencias de la mercancía. Indique el nombre exacto y la dirección del destinatario en España, con un teléfono de contacto de quien recibe.",
         "timing": "El plazo depende de la disponibilidad de camión y del horario de la travesía. Le indicamos un plazo preciso al estudiar su solicitud.",
         "faq": [
-            ("¿El camión espera en Tanger Med?", "Depende del horario de la travesía y de los trámites. El transportista le indica el horario previsto antes de la salida."),
-            ("¿Necesito un agente de aduanas?", "Los trámites aduaneros los gestiona el transportista o sus agentes asociados."),
-            ("¿Puedo enviar solo unos pocos palés?", "Sí, el agrupaje express está pensado para volúmenes pequeños."),
+            ("¿Cómo funciona el transporte por carretera entre Marruecos y España?", "Un camión sale de Marruecos, normalmente desde Tánger Med, cruza el Estrecho en ferri y continúa por carretera hasta el destinatario. Puede reservar un camión completo o un envío agrupado para unos pocos palés. El transportista gestiona el paso de frontera y los trámites."),
+            ("¿Cuánto tarda un camión de Tánger a España?", "Para el sur de España, los transportistas suelen indicar de uno a dos días desde Tánger, sin contar la espera en puerto ni los trámites. La travesía en sí dura unas hora y media. El retraso real depende sobre todo de la espera en puerto, que puede superar los dos días en periodos de mucha carga."),
+            ("¿Hay que reservar plaza en el ferri con antelación?", "Sí. Desde el 9 de diciembre de 2026, los camiones con destino a Tánger Med o Ceuta deben reservar su embarque y su franja de acceso en la plataforma SUMC antes de llegar al puerto de Algeciras. Esa reserva debe preverse desde el inicio de la solicitud."),
+            ("¿Qué documentos se necesitan para cruzar la frontera?", "La carta de porte CMR, la factura comercial y la lista de bultos son los tres documentos básicos. Según la mercancía, también puede hacer falta un certificado de origen o un certificado sanitario. La lista completa está en nuestra guía sobre documentos."),
+            ("¿Pueden los conductores marroquíes entrar todavía en el espacio Schengen?", "Los conductores marroquíes están limitados a 90 días de estancia en cualquier periodo de 180 días en el espacio Schengen. Una parte importante de ellos alcanza ese límite, lo que puede reducir la capacidad disponible. Pregunte al transportista qué conductor hará su viaje y desde qué fecha está disponible."),
+            ("¿Puede rechazarse un camión en la frontera?", "Un expediente incompleto o unos documentos que no coinciden pueden retener el camión en la frontera. Los controles dependen del producto y de la inspección. Un expediente coherente antes de la salida reduce ese riesgo."),
+            ("¿Puedo enviar solo unos pocos palés?", "Sí, el envío agrupado está pensado para volúmenes pequeños de mercancía."),
         ],
     },
     "maroc-madrid": {
