@@ -1,3 +1,4 @@
+import datetime
 import html
 import os
 import shutil
@@ -19,7 +20,7 @@ CITIES = {
 }
 CONTENT = {"fr": content_fr, "en": content_en, "es": content_es}
 
-UPDATED = "2026-12-21"
+UPDATED = datetime.date.today().isoformat()
 NOINDEX = False
 REVIEWED = False
 BYLINE = {
@@ -277,9 +278,10 @@ def contact_page(lang):
 """
 
 
-def head(lang, title, desc, path, extra_ld="", og_type="website"):
+def head(lang, title, desc, path, extra_ld="", og_type="website", alt_paths=None):
+    ap = alt_paths or {l: path for l in LANGS}
     alts = "\n".join(
-        f'  <link rel="alternate" hreflang="{l}" href="{DOMAIN}/{l}/{path}">' for l in LANGS
+        f'  <link rel="alternate" hreflang="{l}" href="{DOMAIN}/{l}/{ap[l]}">' for l in LANGS
     )
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
@@ -290,7 +292,7 @@ def head(lang, title, desc, path, extra_ld="", og_type="website"):
   <meta name="description" content="{html.escape(desc)}">
   <link rel="canonical" href="{DOMAIN}/{lang}/{path}">
 {alts}
-  <link rel="alternate" hreflang="x-default" href="{DOMAIN}/en/{path}">
+  <link rel="alternate" hreflang="x-default" href="{DOMAIN}/en/{ap['en']}">
   <meta property="og:title" content="{html.escape(title)}">
   <meta property="og:description" content="{html.escape(desc)}">
   <meta property="og:type" content="{og_type}">
@@ -628,6 +630,31 @@ def redirect_page(lang, old_slug, new_slug):
 """
 
 
+def alias_page(lang, new_slug):
+    url = f"{DOMAIN}/{lang}/{new_slug}/"
+    text = {
+        "fr": "Cette page a été déplacée.",
+        "en": "This page has moved.",
+        "es": "Esta página se ha trasladado.",
+    }[lang]
+    return f"""<!DOCTYPE html>
+<html lang="{lang}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{text} | Logiterranea</title>
+  <link rel="canonical" href="{url}">
+  <meta http-equiv="refresh" content="0; url={url}">
+  <script>window.location.replace("{url}");</script>
+  <link rel="icon" type="image/svg+xml" href="../../assets/icon.svg?v=6">
+</head>
+<body>
+  <p>{text} <a href="../{new_slug}/">Logiterranea</a></p>
+</body>
+</html>
+"""
+
+
 def legal_page(lang, kind):
     L = LEGAL[lang]
     data = L[kind]
@@ -641,7 +668,7 @@ def legal_page(lang, kind):
         for para in paras:
             body.append(f"    <p>{html.escape(para)}</p>")
     alt = {l: f"{LEGAL[l]['slug_' + kind]}/" for l in LANGS}
-    return head(lang, title, desc[:155], path) + header(lang, "../../", "../", "../", path, alt) + f"""
+    return head(lang, title, desc[:155], path, alt_paths=alt) + header(lang, "../../", "../", "../", path, alt) + f"""
 <main>
 <section class="hero">
   <div class="container">
@@ -683,6 +710,10 @@ def build():
         write(os.path.join(SITE, lang, LEGAL[lang]["slug_privacy"], "index.html"), legal_page(lang, "privacy"))
         write(os.path.join(SITE, lang, LEGAL[lang]["slug_terms"], "index.html"), legal_page(lang, "terms"))
         count += 1
+        # Old English slug that used to be advertised as the Spanish terms page in hreflang
+        if lang == "es":
+            write(os.path.join(SITE, "es", "matching-terms", "index.html"), alias_page("es", LEGAL["es"]["slug_terms"]))
+            count += 1
         for article in CONTENT[lang].ARTICLES:
             write(os.path.join(SITE, lang, "guides", article["slug"], "index.html"), article_page(lang, article))
             count += 1
