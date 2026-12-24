@@ -95,7 +95,7 @@ ARTICLES = [
     },
     {
         "slug": "preparer-transport-urgent",
-        "title": "Préparer un transport urgent : les bonnes informations à donner",
+        "title": "Préparer un transport urgent : les informations clés",
         "description": "Comment décrire une expédition urgente pour obtenir un transporteur rapidement : adresse, marchandise, poids, créneau et contraintes.",
         "body": [
             ("p", "Un transport urgent se joue souvent dans les premières heures. Une demande complète, reçue tôt, obtient une réponse plus rapide et un prix plus juste. Une demande incomplète oblige à poser des questions, et chaque question peut coûter une journée. Voici ce qu'il faut préparer avant d'écrire."),
@@ -165,7 +165,7 @@ ARTICLES = [
     },
     {
         "slug": 'tanger-med-operations-et-flux',
-        "title": "Tanger Med : opérations, flux et temps d'attente",
+        "title": "Tanger Med : opérations, flux et délais",
         "description": "Comment fonctionne le port de Tanger Med pour les camions : contrôles, ferries vers l'Espagne, flux quotidiens et facteurs qui font varier les délais.",
         "body": [('p',
           "Tanger Med est le principal port à conteneurs du Maroc. C'est aussi l'un des points de sortie les plus utilisés pour les camions qui vont vers l'Espagne, puis vers la France, la Belgique et "

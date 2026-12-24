@@ -73,7 +73,7 @@ ROUTES = {
 ARTICLES = [
     {
         "slug": "documents-transport-maroc-espagne",
-        "title": "Documents for road transport between Morocco and Spain",
+        "title": "Documents for Morocco–Spain road transport",
         "description": "The documents to prepare for a road shipment between Morocco and Spain: consignment note, invoice, packing list and proof of origin.",
         "body": [
             ("p", "The crossing between Tanger Med and Algeciras takes about two hours at sea. On this corridor, paperwork causes more delays than the ferry. Carriers and customs brokers agree on one point: most blockages come from an incomplete file or from documents that do not match each other. This guide lists the papers to prepare, who provides them and the order in which to gather them."),
@@ -95,7 +95,7 @@ ARTICLES = [
     },
     {
         "slug": "preparer-transport-urgent",
-        "title": "Preparing an urgent shipment: the information to provide",
+        "title": "Preparing an urgent shipment: what to provide",
         "description": "How to describe an urgent shipment so a carrier can be found quickly: addresses, goods, weight, time slot and constraints.",
         "body": [
             ("p", "An urgent transport is often decided in the first few hours. A complete request, sent early, gets a faster answer and a fairer price. An incomplete one triggers questions, and each question can cost a day. Here is what to prepare before you write."),

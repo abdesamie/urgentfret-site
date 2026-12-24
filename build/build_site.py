@@ -495,7 +495,7 @@ def guides_index(lang):
     path = "guides/"
     title = f"{L['guides']} | Logiterranea"
     desc = {
-        "fr": "Guides pratiques pour les transports routiers entre le Maroc et l'Europe : documents, préparation d'une demande urgente, groupage, frontière et température dirigée.",
+        "fr": "Guides pratiques pour le transport routier entre le Maroc et l'Europe : documents, demande urgente, groupage, frontière et température dirigée.",
         "en": "Practical guides for road transport between Morocco and Europe: documents, urgent requests, groupage, border crossing and temperature-controlled transport.",
         "es": "Guías prácticas para el transporte por carretera entre Marruecos y Europa: documentos, solicitudes urgentes, agrupaje, frontera y temperatura controlada.",
     }[lang]

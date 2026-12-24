@@ -73,7 +73,7 @@ ROUTES = {
 ARTICLES = [
     {
         "slug": "documents-transport-maroc-espagne",
-        "title": "Documentos para el transporte por carretera entre Marruecos y España",
+        "title": "Documentos para el transporte Marruecos–España",
         "description": "Los documentos que hay que preparar para un envío por carretera entre Marruecos y España: carta de porte, factura, lista de empaque y prueba de origen.",
         "body": [
             ("p", "El cruce entre Tánger Med y Algeciras dura apenas dos horas por mar. En este corredor, son los papeles los que hacen esperar al camión. Transportistas y agentes de aduanas coinciden en un punto: la mayoría de los bloqueos vienen de un expediente incompleto o de documentos que no coinciden entre sí. Esta guía repasa los documentos que hay que preparar, quién los facilita y el orden en que conviene reunirlos."),
@@ -95,7 +95,7 @@ ARTICLES = [
     },
     {
         "slug": "preparer-transport-urgent",
-        "title": "Preparar un transporte urgente: la información que hay que dar",
+        "title": "Preparar un transporte urgente: qué información dar",
         "description": "Cómo describir un envío urgente para encontrar rápidamente un transportista: direcciones, mercancía, peso, franja horaria y restricciones.",
         "body": [
             ("p", "Un transporte urgente se decide a menudo en las primeras horas. Una solicitud completa, enviada pronto, obtiene una respuesta más rápida y un precio más justo. Una solicitud incompleta provoca preguntas, y cada pregunta puede costar un día. Esto es lo que conviene preparar antes de escribir."),
@@ -165,7 +165,7 @@ ARTICLES = [
     },
     {
         "slug": 'tanger-med-operations-et-flux',
-        "title": 'Tanger Med: operaciones, flujos y tiempos de espera',
+        "title": 'Tanger Med: operaciones, flujos y esperas',
         "description": 'Cómo funciona el puerto de Tanger Med para camiones: controles, ferris a España, flujos diarios y los factores que cambian los plazos.',
         "body": [('p',
           'Tanger Med es el principal puerto de contenedores de Marruecos. También es uno de los puntos de salida más utilizados por los camiones que se dirigen a España, y de ahí a Francia, Bélgica y '
