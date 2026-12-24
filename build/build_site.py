@@ -108,7 +108,7 @@ T = {
 CONTACT = {
     "fr": {
         "label": "Contact",
-        "title": "Contact | Logiterranea",
+        "title": "Contact : demander un transporteur | Logiterranea",
         "desc": "Contactez Logiterranea : demande de transport, rejoindre notre réseau de transporteurs, partenariat ou question. WhatsApp, e-mail et formulaire.",
         "h1": "Contactez Logiterranea",
         "lead": "Une question, une proposition de partenariat ou une demande de transporteur ? Écrivez-nous par le formulaire, par WhatsApp ou par e-mail. Pour un besoin urgent, WhatsApp est le plus rapide.",
@@ -136,7 +136,7 @@ CONTACT = {
     },
     "en": {
         "label": "Contact",
-        "title": "Contact | Logiterranea",
+        "title": "Contact: request a carrier | Logiterranea",
         "desc": "Contact Logiterranea: transport request, joining our carrier network, partnership or question. WhatsApp, email and online form.",
         "h1": "Contact Logiterranea",
         "lead": "A question, a partnership proposal or a carrier request? Write to us through the form, on WhatsApp or by email. For an urgent need, WhatsApp is the fastest option.",
@@ -164,7 +164,7 @@ CONTACT = {
     },
     "es": {
         "label": "Contacto",
-        "title": "Contacto | Logiterranea",
+        "title": "Contacto: solicitar un transportista | Logiterranea",
         "desc": "Contacte con Logiterranea: solicitud de transporte, unirse a nuestra red de transportistas, colaboración o consulta. WhatsApp, correo y formulario.",
         "h1": "Contacte con Logiterranea",
         "lead": "¿Una consulta, una propuesta de colaboración o una solicitud de transportista? Escríbanos por el formulario, por WhatsApp o por correo. Para una necesidad urgente, WhatsApp es lo más rápido.",
