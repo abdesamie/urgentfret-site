@@ -95,7 +95,7 @@ ARTICLES = [
     },
     {
         "slug": "preparer-transport-urgent",
-        "title": "Preparar un transporte urgente: qué información dar",
+        "title": "Preparar un transporte urgente: información clave",
         "description": "Cómo describir un envío urgente para encontrar rápidamente un transportista: direcciones, mercancía, peso, franja horaria y restricciones.",
         "body": [
             ("p", "Un transporte urgente se decide a menudo en las primeras horas. Una solicitud completa, enviada pronto, obtiene una respuesta más rápida y un precio más justo. Una solicitud incompleta provoca preguntas, y cada pregunta puede costar un día. Esto es lo que conviene preparar antes de escribir."),

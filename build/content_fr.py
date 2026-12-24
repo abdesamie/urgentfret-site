@@ -95,7 +95,7 @@ ARTICLES = [
     },
     {
         "slug": "preparer-transport-urgent",
-        "title": "Préparer un transport urgent : les informations clés",
+        "title": "Préparer un transport urgent : les données clés",
         "description": "Comment décrire une expédition urgente pour obtenir un transporteur rapidement : adresse, marchandise, poids, créneau et contraintes.",
         "body": [
             ("p", "Un transport urgent se joue souvent dans les premières heures. Une demande complète, reçue tôt, obtient une réponse plus rapide et un prix plus juste. Une demande incomplète oblige à poser des questions, et chaque question peut coûter une journée. Voici ce qu'il faut préparer avant d'écrire."),
