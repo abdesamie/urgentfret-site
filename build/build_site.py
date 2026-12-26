@@ -1,5 +1,6 @@
 import datetime
 import html
+import json
 import os
 import shutil
 import sys
@@ -12,6 +13,127 @@ from legal import LEGAL, DATE as LEGAL_DATE
 SITE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DOMAIN = "https://logiterranea.com"
 WA = "https://wa.me/33751288677"
+
+# Google tag (Google-only container) — forwards pageviews to the Logiterranea GA4 property.
+GA4_ID = "G-2VK3MSJVMV"
+GA4_TEXT = {
+    "fr": {
+        "msg": "Nous utilisons Google Analytics pour mesurer l'audience du site et l'améliorer. Acceptez-vous les cookies de mesure d'audience ?",
+        "link": "Politique de confidentialité",
+        "href": "/fr/confidentialite/",
+        "ok": "Accepter",
+        "no": "Refuser",
+        "manage": "Gérer les cookies",
+    },
+    "en": {
+        "msg": "We use Google Analytics to measure site traffic and improve the site. Do you accept analytics cookies?",
+        "link": "Privacy policy",
+        "href": "/en/privacy/",
+        "ok": "Accept",
+        "no": "Refuse",
+        "manage": "Cookie settings",
+    },
+    "es": {
+        "msg": "Utilizamos Google Analytics para medir la audiencia del sitio y mejorarlo. ¿Acepta las cookies de análisis?",
+        "link": "Política de privacidad",
+        "href": "/es/privacidad/",
+        "ok": "Aceptar",
+        "no": "Rechazar",
+        "manage": "Gestionar cookies",
+    },
+}
+GA4_JS = """  <script>
+(function () {
+  var C = __CONFIG__;
+  var KEY = "logiterranea_consent";
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag("consent", "default", {
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    ad_personalization: "denied",
+    analytics_storage: "denied",
+    functionality_storage: "granted",
+    security_storage: "granted"
+  });
+
+  function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
+
+  function loadGA() {
+    if (window.__gaLoaded) return;
+    window.__gaLoaded = true;
+    gtag("consent", "update", { analytics_storage: "granted" });
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://www.googletagmanager.com/gtag/js?id=" + C.id;
+    document.head.appendChild(s);
+    gtag("js", new Date());
+    gtag("config", C.id);
+  }
+
+  function showBanner() {
+    var old = document.getElementById("cookie-bar");
+    if (old) old.remove();
+    var bar = document.createElement("div");
+    bar.id = "cookie-bar";
+    bar.setAttribute("role", "dialog");
+    bar.setAttribute("aria-label", "Cookies");
+    var p = document.createElement("p");
+    p.appendChild(document.createTextNode(C.msg + " "));
+    var a = document.createElement("a");
+    a.href = C.href;
+    a.textContent = C.link;
+    p.appendChild(a);
+    var ok = document.createElement("button");
+    ok.type = "button";
+    ok.className = "btn";
+    ok.textContent = C.ok;
+    ok.addEventListener("click", function () { save("granted"); loadGA(); bar.remove(); });
+    var no = document.createElement("button");
+    no.type = "button";
+    no.className = "cookie-refuse";
+    no.textContent = C.no;
+    no.addEventListener("click", function () { save("denied"); bar.remove(); });
+    var actions = document.createElement("div");
+    actions.className = "cookie-actions";
+    actions.appendChild(ok);
+    actions.appendChild(no);
+    bar.appendChild(p);
+    bar.appendChild(actions);
+    document.body.appendChild(bar);
+  }
+
+  function addManage() {
+    var foot = document.querySelector("footer .foot > div:last-child");
+    if (!foot || document.getElementById("cookie-manage")) return;
+    var b = document.createElement("button");
+    b.type = "button";
+    b.id = "cookie-manage";
+    b.className = "cookie-settings";
+    b.textContent = C.manage;
+    b.addEventListener("click", showBanner);
+    foot.appendChild(document.createTextNode(" · "));
+    foot.appendChild(b);
+  }
+
+  function start() {
+    var state = stored();
+    if (state === "granted") loadGA();
+    else if (state !== "denied") showBanner();
+    addManage();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
+  </script>"""
+
+
+def ga4(lang):
+    config = dict(GA4_TEXT[lang], id=GA4_ID)
+    return GA4_JS.replace("__CONFIG__", json.dumps(config, ensure_ascii=False))
 LANGS = ["fr", "en", "es"]
 CITIES = {
     "fr": ["Casablanca", "Rabat", "Marrakech", "Agadir", "Fès", "Meknès", "Oujda", "Tétouan", "Tanger"],
@@ -299,7 +421,8 @@ def head(lang, title, desc, path, extra_ld="", og_type="website", alt_paths=None
   <meta property="og:url" content="{DOMAIN}/{lang}/{path}">
   <meta name="robots" content="{'noindex, nofollow' if NOINDEX else 'index, follow'}">
   <link rel="icon" type="image/svg+xml" href="{'../' * (path.count('/') + 1)}assets/icon.svg?v=6">
-  <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css?v=5">{extra_ld}
+  <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css?v=6">{extra_ld}
+{ga4(lang)}
 </head>
 <body>
 """

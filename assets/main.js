@@ -152,6 +152,9 @@ document.querySelectorAll('form[data-urgent-form]').forEach((form) => {
         form.reset();
         form.querySelectorAll('.address-status').forEach((node) => { node.textContent = ''; });
         if (success) success.style.display = 'block';
+        if (window.__gaLoaded && typeof window.gtag === 'function') {
+          window.gtag('event', 'generate_lead', { form_language: LANG });
+        }
       } else {
         alert(form.dataset.errorMessage || 'Error');
       }
