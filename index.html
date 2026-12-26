@@ -32,16 +32,18 @@
   function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
-  function loadGA() {
+  function ensureConfigured() {
+    if (window.__gaConfigured) return;
+    window.__gaConfigured = true;
+    gtag("js", new Date());
+    gtag("config", C.id);
+  }
+
+  function grant() {
     if (window.__gaLoaded) return;
     window.__gaLoaded = true;
     gtag("consent", "update", { analytics_storage: "granted" });
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + C.id;
-    document.head.appendChild(s);
-    gtag("js", new Date());
-    gtag("config", C.id);
+    ensureConfigured();
   }
 
   function showBanner() {
@@ -61,7 +63,7 @@
     ok.type = "button";
     ok.className = "btn";
     ok.textContent = C.ok;
-    ok.addEventListener("click", function () { save("granted"); loadGA(); bar.remove(); });
+    ok.addEventListener("click", function () { save("granted"); grant(); bar.remove(); });
     var no = document.createElement("button");
     no.type = "button";
     no.className = "cookie-refuse";
@@ -91,8 +93,18 @@
 
   function start() {
     var state = stored();
-    if (state === "granted") loadGA();
-    else if (state !== "denied") showBanner();
+    if (state === "granted") {
+      grant();
+    } else if (state === "denied") {
+      // Refused previously: do not configure the tag; no data is sent to Google Analytics.
+      var s = document.getElementById("logi-gtag");
+      if (s) s.remove();
+    } else {
+      // No choice yet: the static Google tag loads in consent mode (denied, cookieless)
+      // so Google can detect it; cookies are only set after the visitor accepts.
+      ensureConfigured();
+      showBanner();
+    }
     addManage();
   }
 
@@ -100,6 +112,7 @@
   else start();
 })();
   </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2VK3MSJVMV" id="logi-gtag"></script>
 </head>
 <body>
 <header>

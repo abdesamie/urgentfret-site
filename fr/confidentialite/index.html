@@ -36,16 +36,18 @@
   function stored() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function save(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
-  function loadGA() {
+  function ensureConfigured() {
+    if (window.__gaConfigured) return;
+    window.__gaConfigured = true;
+    gtag("js", new Date());
+    gtag("config", C.id);
+  }
+
+  function grant() {
     if (window.__gaLoaded) return;
     window.__gaLoaded = true;
     gtag("consent", "update", { analytics_storage: "granted" });
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + C.id;
-    document.head.appendChild(s);
-    gtag("js", new Date());
-    gtag("config", C.id);
+    ensureConfigured();
   }
 
   function showBanner() {
@@ -65,7 +67,7 @@
     ok.type = "button";
     ok.className = "btn";
     ok.textContent = C.ok;
-    ok.addEventListener("click", function () { save("granted"); loadGA(); bar.remove(); });
+    ok.addEventListener("click", function () { save("granted"); grant(); bar.remove(); });
     var no = document.createElement("button");
     no.type = "button";
     no.className = "cookie-refuse";
@@ -95,8 +97,18 @@
 
   function start() {
     var state = stored();
-    if (state === "granted") loadGA();
-    else if (state !== "denied") showBanner();
+    if (state === "granted") {
+      grant();
+    } else if (state === "denied") {
+      // Refused previously: do not configure the tag; no data is sent to Google Analytics.
+      var s = document.getElementById("logi-gtag");
+      if (s) s.remove();
+    } else {
+      // No choice yet: the static Google tag loads in consent mode (denied, cookieless)
+      // so Google can detect it; cookies are only set after the visitor accepts.
+      ensureConfigured();
+      showBanner();
+    }
     addManage();
   }
 
@@ -104,6 +116,7 @@
   else start();
 })();
   </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2VK3MSJVMV" id="logi-gtag"></script>
 </head>
 <body>
 <header>
@@ -134,7 +147,7 @@
   <div class="container" style="max-width:780px">
     <h2>Données collectées</h2>
     <p>Lorsque vous envoyez une demande de transport : nom, société, téléphone, e-mail, adresses de chargement et de livraison, nature et poids de la marchandise, date et niveau d&#x27;urgence souhaités.</p>
-    <p>Avec votre consentement, le site utilise Google Analytics 4 (Google LLC, États-Unis) pour mesurer l&#x27;audience : pages consultées, source de trafic, pays, type d&#x27;appareil. Aucun cookie de mesure n&#x27;est déposé avant votre accord. Vous pouvez refuser ou retirer votre consentement à tout moment via le bouton « Gérer les cookies » en bas de page.</p>
+    <p>Avec votre consentement, le site utilise Google Analytics 4 (Google LLC, États-Unis) pour mesurer l&#x27;audience : pages consultées, source de trafic, pays, type d&#x27;appareil. Aucun cookie de mesure n&#x27;est déposé sans votre accord. Avant votre choix, seul un signal de mesure sans cookie est envoyé ; en cas de refus, la mesure est désactivée lors de vos visites suivantes. Vous pouvez refuser ou retirer votre consentement à tout moment via le bouton « Gérer les cookies » en bas de page.</p>
     <h2>Finalités</h2>
     <p>Vos données servent uniquement à traiter votre demande et à vous mettre en relation avec un transporteur disponible.</p>
     <h2>Destinataires</h2>
