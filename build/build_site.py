@@ -18,6 +18,10 @@ LI_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" foc
 
 # Google tag (Google-only container) — forwards pageviews to the Logiterranea GA4 property.
 GA4_ID = "G-2VK3MSJVMV"
+# Cloudflare Web Analytics — cookieless, aggregated audience measurement (no consent needed).
+CF_BEACON = """  <!-- Cloudflare Web Analytics -->
+  <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5365628a9d5c4dcb9bedf98b68f00f39"}'></script>
+  <!-- End Cloudflare Web Analytics -->"""
 GA4_TEXT = {
     "fr": {
         "msg": "Nous utilisons Google Analytics pour mesurer l'audience du site et l'améliorer. Acceptez-vous les cookies de mesure d'audience ?",
@@ -445,6 +449,7 @@ def head(lang, title, desc, path, extra_ld="", og_type="website", alt_paths=None
   <link rel="icon" type="image/svg+xml" href="{'../' * (path.count('/') + 1)}assets/icon.svg?v=6">
   <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css?v=7">{extra_ld}
 {ga4(lang)}
+{CF_BEACON}
 </head>
 <body>
 """

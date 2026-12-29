@@ -1,4 +1,4 @@
-DATE = "26 décembre 2026"
+DATE = "29 décembre 2026"
 
 LEGAL = {
     "fr": {
@@ -33,6 +33,7 @@ LEGAL = {
                 ("Données collectées", [
                     "Lorsque vous envoyez une demande de transport : nom, société, téléphone, e-mail, adresses de chargement et de livraison, nature et poids de la marchandise, date et niveau d'urgence souhaités.",
                     "Avec votre consentement, le site utilise Google Analytics 4 (Google LLC, États-Unis) pour mesurer l'audience : pages consultées, source de trafic, pays, type d'appareil. Aucun cookie de mesure n'est déposé sans votre accord. Avant votre choix, seul un signal de mesure sans cookie est envoyé ; en cas de refus, la mesure est désactivée lors de vos visites suivantes. Vous pouvez refuser ou retirer votre consentement à tout moment via le bouton « Gérer les cookies » en bas de page.",
+                    "Le site utilise également Cloudflare Web Analytics (Cloudflare, Inc., États-Unis), une mesure d'audience agrégée sans cookie ni identifiant personnel, qui ne requiert pas votre consentement.",
                 ]),
                 ("Finalités", [
                     "Vos données servent uniquement à traiter votre demande et à vous mettre en relation avec un transporteur disponible.",
@@ -86,6 +87,7 @@ LEGAL = {
                 ("Data we collect", [
                     "When you send a transport request: name, company, phone, email, pickup and delivery addresses, type and weight of goods, requested date and urgency.",
                     "With your consent, this website uses Google Analytics 4 (Google LLC, United States) to measure traffic: pages viewed, traffic source, country, device type. No analytics cookie is set without your consent. Before you choose, only a cookieless measurement signal is sent; if you refuse, measurement is disabled on your subsequent visits. You can refuse or withdraw your consent at any time via the \"Cookie settings\" button at the bottom of the page.",
+                    "The website also uses Cloudflare Web Analytics (Cloudflare, Inc., United States), an aggregated cookieless audience measurement with no personal identifier, which does not require your consent.",
                 ]),
                 ("Purposes", [
                     "Your data is used only to process your request and to connect you with an available carrier.",
@@ -139,6 +141,7 @@ LEGAL = {
                 ("Datos que recogemos", [
                     "Al enviar una solicitud de transporte: nombre, empresa, teléfono, correo electrónico, direcciones de carga y entrega, tipo y peso de la mercancía, fecha y nivel de urgencia deseados.",
                     "Con su consentimiento, el sitio utiliza Google Analytics 4 (Google LLC, Estados Unidos) para medir la audiencia: páginas vistas, fuente de tráfico, país y tipo de dispositivo. No se instala ninguna cookie de análisis sin su consentimiento. Antes de su elección solo se envía una señal de medición sin cookies; si rechaza, la medición se desactiva en sus visitas posteriores. Puede rechazar o retirar su consentimiento en cualquier momento mediante el botón «Gestionar cookies» al pie de la página.",
+                    "El sitio también utiliza Cloudflare Web Analytics (Cloudflare, Inc., Estados Unidos), una medición de audiencia agregada sin cookies ni identificadores personales, que no requiere su consentimiento.",
                 ]),
                 ("Finalidades", [
                     "Sus datos se utilizan únicamente para tramitar su solicitud y ponerle en contacto con un transportista disponible.",
