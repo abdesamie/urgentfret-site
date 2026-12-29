@@ -13,6 +13,8 @@ from legal import LEGAL, DATE as LEGAL_DATE
 SITE = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 DOMAIN = "https://logiterranea.com"
 WA = "https://wa.me/33751288677"
+LINKEDIN = "https://www.linkedin.com/company/147168125/"
+LI_SVG = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.78C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.78 24h20.44c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></svg>'
 
 # Google tag (Google-only container) — forwards pageviews to the Logiterranea GA4 property.
 GA4_ID = "G-2VK3MSJVMV"
@@ -251,6 +253,7 @@ CONTACT = {
         "wa": "WhatsApp",
         "phone": "Téléphone",
         "email": "E-mail",
+        "linkedin": "Suivez la page Logiterranea sur LinkedIn",
         "base": "Basé à Tanger, Maroc. Nous intervenons dans les deux sens entre le Maroc et l'Europe.",
         "form_h": "Formulaire de contact",
         "form_sub": "Pour une demande de transport avec adresses de chargement et de livraison, utilisez plutôt le <a href=\"../#devis\">formulaire de la page d'accueil</a> : il pré-vérifie les adresses.",
@@ -279,6 +282,7 @@ CONTACT = {
         "wa": "WhatsApp",
         "phone": "Phone",
         "email": "Email",
+        "linkedin": "Follow Logiterranea's page on LinkedIn",
         "base": "Based in Tangier, Morocco. We operate in both directions between Morocco and Europe.",
         "form_h": "Contact form",
         "form_sub": "For a transport request with loading and delivery addresses, please use the <a href=\"../#request\">form on the home page</a> instead: it checks the addresses first.",
@@ -307,6 +311,7 @@ CONTACT = {
         "wa": "WhatsApp",
         "phone": "Teléfono",
         "email": "Correo",
+        "linkedin": "Siga la página de Logiterranea en LinkedIn",
         "base": "Con sede en Tánger, Marruecos. Operamos en ambos sentidos entre Marruecos y Europa.",
         "form_h": "Formulario de contacto",
         "form_sub": "Para una solicitud de transporte con direcciones de carga y entrega, utilice mejor el <a href=\"../#solicitud\">formulario de la página de inicio</a>: verifica primero las direcciones.",
@@ -356,6 +361,10 @@ def contact_page(lang):
       <div class="card">
         <h3>{html.escape(c["email"])}</h3>
         <p><a href="mailto:contact@logiterranea.com">contact@logiterranea.com</a></p>
+      </div>
+      <div class="card">
+        <h3>LinkedIn</h3>
+        <p><a href="{LINKEDIN}" target="_blank" rel="noopener">{html.escape(c["linkedin"])}</a></p>
       </div>
     </div>
     <p class="form-note">{html.escape(c["base"])}</p>
@@ -434,7 +443,7 @@ def head(lang, title, desc, path, extra_ld="", og_type="website", alt_paths=None
   <meta property="og:url" content="{DOMAIN}/{lang}/{path}">
   <meta name="robots" content="{'noindex, nofollow' if NOINDEX else 'index, follow'}">
   <link rel="icon" type="image/svg+xml" href="{'../' * (path.count('/') + 1)}assets/icon.svg?v=6">
-  <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css?v=6">{extra_ld}
+  <link rel="stylesheet" href="{'../' * (path.count('/') + 1)}assets/style.css?v=7">{extra_ld}
 {ga4(lang)}
 </head>
 <body>
@@ -454,6 +463,7 @@ def header(lang, root, home, guides_link, path, alt_paths=None):
       <a href="/{lang}/contact/">{CONTACT[lang]["label"]}</a>
     </nav>
     <div class="lang">
+      <a class="social-btn" href="{LINKEDIN}" target="_blank" rel="noopener" aria-label="Logiterranea on LinkedIn" title="LinkedIn">{LI_SVG}</a>
       <a href="{root}fr/{alt["fr"]}" lang="fr">FR</a>
       <a href="{root}en/{alt["en"]}" lang="en">EN</a>
       <a href="{root}es/{alt["es"]}" lang="es">ES</a>
@@ -471,7 +481,8 @@ def footer(lang, root="../../"):
     <div>
       <strong>Logiterranea</strong><br>
       {t["footer"]}<br>
-      <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:contact@logiterranea.com">contact@logiterranea.com</a>
+      <a href="tel:+33751288677">+33 751288677</a> · <a href="mailto:contact@logiterranea.com">contact@logiterranea.com</a><br>
+      <a class="social-link" href="{LINKEDIN}" target="_blank" rel="noopener" aria-label="Logiterranea on LinkedIn">{LI_SVG} LinkedIn</a>
     </div>
     <div>
       <a href="/{lang}/contact/">{CONTACT[lang]["label"]}</a> · <a href="{root}{lang}/{L["slug_legal"]}/">{L["label_legal"]}</a> · <a href="{root}{lang}/{L["slug_privacy"]}/">{L["label_privacy"]}</a> · <a href="{root}{lang}/{L["slug_terms"]}/">{L["label_terms"]}</a>
